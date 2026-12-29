@@ -1,7 +1,7 @@
 # Baia Grdzelishvili’s personal website
 
 Open [index.html](index.html) in a browser. The six pages and their galleries work directly from disk. The gallery viewer adds keyboard and button navigation when JavaScript is available. Links to articles, presentations, LinkedIn, and videos lead to their original sources.
-
+ 
 ## Edit the site
 
 | To update | Edit |
