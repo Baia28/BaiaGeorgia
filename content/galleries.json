@@ -1,0 +1,268 @@
+{
+  "about-me": {
+    "title": "About me photos",
+    "items": [
+      "academics-5",
+      "academics-carousel-0"
+    ],
+    "carousel": true
+  },
+  "academic-york": {
+    "title": "York College photos",
+    "items": [
+      "academics-0",
+      "academics-1",
+      "academics-2",
+      "academics-3",
+      "academics-carousel-0",
+      "academics-carousel-1"
+    ],
+    "carousel": true
+  },
+  "academic-perkiomen": {
+    "title": "Perkiomen photos",
+    "items": [
+      "academics-4",
+      "academics-5"
+    ],
+    "carousel": true
+  },
+  "academic-georgia": {
+    "title": "School and press images from Georgia",
+    "items": [
+      "academics-6",
+      "academics-7",
+      "academics-8"
+    ],
+    "carousel": true
+  },
+  "georgian-research": {
+    "title": "Application screenshots and activity log",
+    "items": [
+      "engineering-experience-carousel-0",
+      "engineering-experience-carousel-1",
+      "engineering-experience-carousel-2",
+      "engineering-experience-carousel-3",
+      "engineering-experience-carousel-4",
+      "engineering-experience-carousel-5",
+      "engineering-experience-carousel-6",
+      "engineering-experience-carousel-7",
+      "engineering-experience-0"
+    ]
+  },
+  "kiosk": {
+    "title": "Research poster and kiosk interface",
+    "items": [
+      "engineering-experience-1",
+      "engineering-experience-2"
+    ]
+  },
+  "analyzer": {
+    "title": "Co-op photo and poster with PCB designs",
+    "items": [
+      "engineering-experience-3",
+      "engineering-experience-4"
+    ]
+  },
+  "engineering-2026": {
+    "title": "Poster and ethics competition photos",
+    "items": [
+      "engineering-experience-5",
+      "engineering-experience-6"
+    ]
+  },
+  "medwheel": {
+    "title": "MedWheel prototype, demonstration, and team photos",
+    "items": [
+      "engineering-experience-7",
+      "engineering-experience-8",
+      "engineering-experience-9",
+      "engineering-experience-10"
+    ]
+  },
+  "space-spotter": {
+    "title": "Space Spotter prototype and team",
+    "items": [
+      "engineering-experience-13",
+      "engineering-experience-12"
+    ],
+    "carousel": true
+  },
+  "other-competitions": {
+    "title": "Design competition and hackathon gallery",
+    "items": [
+      "engineering-experience-14",
+      "engineering-experience-15",
+      "engineering-experience-16",
+      "engineering-experience-17",
+      "engineering-experience-18",
+      "engineering-experience-19",
+      "engineering-experience-20",
+      "engineering-experience-21",
+      "engineering-experience-22",
+      "engineering-experience-23",
+      "engineering-experience-24",
+      "engineering-experience-25"
+    ]
+  },
+  "robotics-club-projects": {
+    "title": "AI Institute and Robotics Club photos",
+    "items": [
+      "engineering-experience-26",
+      "engineering-experience-27"
+    ]
+  },
+  "autogarden": {
+    "title": "AutoGarden build photos",
+    "items": [
+      "engineering-experience-28",
+      "engineering-experience-29"
+    ]
+  },
+  "roboto": {
+    "title": "Roboto-Musician awards, exhibition, and TV appearance",
+    "items": [
+      "engineering-experience-30",
+      "engineering-experience-31",
+      "engineering-experience-32",
+      "engineering-experience-33"
+    ]
+  },
+  "photoresistor": {
+    "title": "PCB layout and board model",
+    "items": [
+      "engineering-experience-34",
+      "engineering-experience-35"
+    ]
+  },
+  "ieee-campus": {
+    "title": "Earlier IEEE campus event materials",
+    "items": [
+      "leadership-carousel-0",
+      "leadership-carousel-1",
+      "leadership-0"
+    ],
+    "carousel": true
+  },
+  "ieee-conference-activities": {
+    "title": "IEEE conference activities",
+    "items": [
+      "leadership-2",
+      "leadership-3",
+      "leadership-4",
+      "leadership-5",
+      "leadership-6",
+      "leadership-7"
+    ]
+  },
+  "earlier-conferences": {
+    "title": "Women in STEM and WiSE conferences",
+    "items": [
+      "leadership-18",
+      "leadership-16",
+      "leadership-17"
+    ]
+  },
+  "robotics-teachers": {
+    "title": "Teacher training camp photos",
+    "items": [
+      "leadership-carousel-17",
+      "leadership-carousel-18",
+      "leadership-carousel-19",
+      "leadership-carousel-20",
+      "leadership-carousel-21",
+      "leadership-carousel-22",
+      "leadership-carousel-23",
+      "leadership-carousel-24",
+      "leadership-carousel-25",
+      "leadership-carousel-26",
+      "leadership-carousel-27"
+    ]
+  },
+  "bakuriani": {
+    "title": "Robotics summer camp photos",
+    "items": [
+      "leadership-20",
+      "leadership-21"
+    ]
+  },
+  "tech-tinkers": {
+    "title": "Tech Tinkers workshop photos",
+    "items": [
+      "leadership-22",
+      "leadership-23"
+    ]
+  },
+  "american-corner": {
+    "title": "American Corner programming course photos",
+    "items": [
+      "leadership-24",
+      "leadership-25",
+      "leadership-26"
+    ]
+  },
+  "course-redesign": {
+    "title": "Engineering course redesign team photos",
+    "items": [
+      "leadership-27",
+      "leadership-28"
+    ]
+  },
+  "technovation": {
+    "title": "Technovation Girls photos",
+    "items": [
+      "leadership-29",
+      "leadership-30"
+    ]
+  },
+  "robotics-club": {
+    "title": "Robotics Club photos",
+    "items": [
+      "leadership-8",
+      "leadership-9",
+      "leadership-10"
+    ]
+  },
+  "girl-scouts": {
+    "title": "Girl Scout mentoring photos",
+    "items": [
+      "leadership-11",
+      "leadership-12"
+    ]
+  },
+  "tea-time": {
+    "title": "Tea Time photos",
+    "items": [
+      "leadership-carousel-2",
+      "leadership-carousel-3"
+    ]
+  },
+  "cern": {
+    "title": "CERN visit",
+    "items": [
+      "leadership-carousel-4",
+      "leadership-carousel-5",
+      "leadership-carousel-6",
+      "leadership-carousel-7",
+      "leadership-carousel-8",
+      "leadership-carousel-9"
+    ]
+  },
+  "un": {
+    "title": "United Nations visit",
+    "items": [
+      "leadership-carousel-10",
+      "leadership-carousel-11",
+      "leadership-carousel-12"
+    ]
+  },
+  "ieee-rowan": {
+    "title": "Rowan University conference",
+    "items": [
+      "leadership-carousel-13",
+      "leadership-carousel-14",
+      "leadership-carousel-15",
+      "leadership-carousel-16"
+    ]
+  }
+}

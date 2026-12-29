@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>$title</title>
+  <meta name="description" content="$description">
+  <link rel="icon" href="assets/graphics/baia-logo.png" type="image/png">
+  <link rel="stylesheet" href="styles/base.css">
+  <link rel="stylesheet" href="styles/home.css">
+  <link rel="stylesheet" href="styles/pages.css">
+  <link rel="stylesheet" href="styles/gallery.css">
+  <link rel="stylesheet" href="styles/timeline.css">
+  <link rel="stylesheet" href="styles/awards.css">
+  <link rel="stylesheet" href="styles/portfolio.css">
+  <script defer src="scripts/gallery.js"></script>
+  <script defer src="scripts/navigation.js"></script>
+  <script defer src="scripts/motion.js"></script>
+</head>
+<body class="$page_class" id="top">
+  <a class="skip-link" href="#content">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="logo" href="index.html" aria-label="Baia Grdzelishvili, home">
+        <img src="assets/graphics/baia-logo.png" alt="" width="52" height="52">
+        <span class="signature">$signature</span>
+      </a>
+      <nav class="desktop-nav" aria-label="Main navigation">$navigation</nav>
+      <a class="button contact-button" href="contact.html"$contact_current>Contact <span aria-hidden="true">↗</span></a>
+      <details class="mobile-nav">
+        <summary>Menu <span aria-hidden="true">☰</span></summary>
+        <nav aria-label="Main navigation">$navigation<a href="contact.html"$contact_current>Contact &amp; links</a></nav>
+      </details>
+    </div>
+  </header>
+  <main id="content" tabindex="-1">
+$header
+$body
+  </main>
+  <footer class="site-footer" id="site-footer">
+    <div class="wrap footer-inner">
+      <a class="footer-name" href="index.html">Baia Grdzelishvili</a>
+      <a href="contact.html">Contact &amp; links</a>
+      <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
+    </div>
+  </footer>
+  <dialog class="image-viewer" aria-label="Image viewer">
+    <div class="viewer-header">
+      <p class="viewer-position" aria-live="polite"></p>
+      <button type="button" data-close aria-label="Close image viewer" autofocus>×</button>
+    </div>
+    <img alt="">
+    <div class="viewer-actions">
+      <button type="button" data-step="-1">← <span>Previous</span></button>
+      <a class="full-image" target="_blank" rel="noopener">Open full-size image <span aria-hidden="true">↗</span></a>
+      <button type="button" data-step="1"><span>Next</span> →</button>
+    </div>
+  </dialog>
+</body>
+</html>

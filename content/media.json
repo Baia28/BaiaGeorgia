@@ -1,0 +1,1745 @@
+{
+  "academics-0": {
+    "file": "assets/gallery/academics/0.png",
+    "thumbnail": "assets/gallery/academics/0-preview.webp",
+    "alt": "York College campus in autumn",
+    "width": 750,
+    "height": 421
+  },
+  "academics-1": {
+    "file": "assets/gallery/academics/1.png",
+    "thumbnail": "assets/gallery/academics/1-preview.webp",
+    "alt": "York College students talking outdoors",
+    "width": 750,
+    "height": 330
+  },
+  "academics-2": {
+    "file": "assets/gallery/academics/2.jpg",
+    "thumbnail": "assets/gallery/academics/2-preview.webp",
+    "alt": "Baia on the York College campus with Georgian and U.S. flags",
+    "width": 512,
+    "height": 269
+  },
+  "academics-3": {
+    "file": "assets/gallery/academics/3.jpg",
+    "thumbnail": "assets/gallery/academics/3-preview.webp",
+    "alt": "Group photo of York College students",
+    "width": 750,
+    "height": 500
+  },
+  "academics-4": {
+    "file": "assets/gallery/academics/4.jpg",
+    "thumbnail": "assets/gallery/academics/4-preview.webp",
+    "alt": "Perkiomen graduation and award presentation",
+    "width": 750,
+    "height": 676
+  },
+  "academics-5": {
+    "file": "assets/gallery/academics/5.png",
+    "thumbnail": "assets/gallery/academics/5-preview.webp",
+    "alt": "Baia in traditional Georgian dance attire",
+    "width": 500,
+    "height": 750
+  },
+  "academics-6": {
+    "file": "assets/gallery/academics/6.png",
+    "thumbnail": "assets/gallery/academics/6-preview.webp",
+    "alt": "Georgia Ministry of Education profile of Baia",
+    "width": 750,
+    "height": 422
+  },
+  "academics-7": {
+    "file": "assets/gallery/academics/7.jpg",
+    "thumbnail": "assets/gallery/academics/7-preview.webp",
+    "alt": "Baia in a Euronews Georgia segment",
+    "width": 750,
+    "height": 422
+  },
+  "academics-8": {
+    "file": "assets/gallery/academics/8.png",
+    "thumbnail": "assets/gallery/academics/8-preview.webp",
+    "alt": "Tbilisi Classical Gymnasium building",
+    "width": 750,
+    "height": 456
+  },
+  "academics-banner-0": {
+    "file": "assets/gallery/academics/banner-0.png",
+    "thumbnail": "assets/gallery/academics/banner-0-preview.webp",
+    "alt": "Books and a chalkboard from the original academics page",
+    "width": 750,
+    "height": 335
+  },
+  "academics-carousel-0": {
+    "file": "assets/gallery/academics/carousel-0.jpg",
+    "thumbnail": "assets/gallery/academics/carousel-0-preview.webp",
+    "alt": "Baia outdoors in front of a York College billboard",
+    "width": 422,
+    "height": 750
+  },
+  "academics-carousel-1": {
+    "file": "assets/gallery/academics/carousel-1.jpg",
+    "thumbnail": "assets/gallery/academics/carousel-1-preview.webp",
+    "alt": "York College billboard",
+    "width": 422,
+    "height": 750
+  },
+  "awards-certifications-0": {
+    "file": "assets/gallery/awards-certifications/0.png",
+    "thumbnail": "assets/gallery/awards-certifications/0-preview.webp",
+    "alt": "SWE Philadelphia scholarship announcement",
+    "width": 750,
+    "height": 734
+  },
+  "awards-certifications-1": {
+    "file": "assets/gallery/awards-certifications/1.jpg",
+    "thumbnail": "assets/gallery/awards-certifications/1-preview.webp",
+    "alt": "Baia and the Manufacturing PA award-winning poster",
+    "width": 750,
+    "height": 750
+  },
+  "awards-certifications-10": {
+    "file": "assets/gallery/awards-certifications/10.jpg",
+    "thumbnail": "assets/gallery/awards-certifications/10-preview.webp",
+    "alt": "Group photo at the Women in Technology awards",
+    "width": 750,
+    "height": 512
+  },
+  "awards-certifications-100": {
+    "file": "assets/gallery/awards-certifications/100.png",
+    "thumbnail": "assets/gallery/awards-certifications/100-preview.webp",
+    "alt": "U.S. Embassy Summer Reading Challenge gold certificate",
+    "width": 562,
+    "height": 750
+  },
+  "awards-certifications-101": {
+    "file": "assets/gallery/awards-certifications/101.png",
+    "thumbnail": "assets/gallery/awards-certifications/101-preview.webp",
+    "alt": "English program document",
+    "width": 484,
+    "height": 642
+  },
+  "awards-certifications-102": {
+    "file": "assets/gallery/awards-certifications/102.png",
+    "thumbnail": "assets/gallery/awards-certifications/102-preview.webp",
+    "alt": "Stamped English program document",
+    "width": 611,
+    "height": 750
+  },
+  "awards-certifications-103": {
+    "file": "assets/gallery/awards-certifications/103.jpg",
+    "thumbnail": "assets/gallery/awards-certifications/103-preview.webp",
+    "alt": "Startup Weekend Youth Tbilisi certificate",
+    "width": 750,
+    "height": 540
+  },
+  "awards-certifications-104": {
+    "file": "assets/gallery/awards-certifications/104.png",
+    "thumbnail": "assets/gallery/awards-certifications/104-preview.webp",
+    "alt": "eTwinning pupil quality label",
+    "width": 750,
+    "height": 541
+  },
+  "awards-certifications-105": {
+    "file": "assets/gallery/awards-certifications/105.png",
+    "thumbnail": "assets/gallery/awards-certifications/105-preview.webp",
+    "alt": "eTwinning certificate in Georgian",
+    "width": 637,
+    "height": 434
+  },
+  "awards-certifications-106": {
+    "file": "assets/gallery/awards-certifications/106.png",
+    "thumbnail": "assets/gallery/awards-certifications/106-preview.webp",
+    "alt": "English eTwinning certificate",
+    "width": 710,
+    "height": 483
+  },
+  "awards-certifications-107": {
+    "file": "assets/gallery/awards-certifications/107.png",
+    "thumbnail": "assets/gallery/awards-certifications/107-preview.webp",
+    "alt": "3D modeling and printing certificate",
+    "width": 637,
+    "height": 424
+  },
+  "awards-certifications-108": {
+    "file": "assets/gallery/awards-certifications/108.png",
+    "thumbnail": "assets/gallery/awards-certifications/108-preview.webp",
+    "alt": "English certificate for 3D modeling and printing",
+    "width": 750,
+    "height": 550
+  },
+  "awards-certifications-109": {
+    "file": "assets/gallery/awards-certifications/109.png",
+    "thumbnail": "assets/gallery/awards-certifications/109-preview.webp",
+    "alt": "Chess diploma",
+    "width": 630,
+    "height": 455
+  },
+  "awards-certifications-11": {
+    "file": "assets/gallery/awards-certifications/11.png",
+    "thumbnail": "assets/gallery/awards-certifications/11-preview.webp",
+    "alt": "Printed materials from the Women in Technology awards",
+    "width": 526,
+    "height": 750
+  },
+  "awards-certifications-110": {
+    "file": "assets/gallery/awards-certifications/110.png",
+    "thumbnail": "assets/gallery/awards-certifications/110-preview.webp",
+    "alt": "English school diploma",
+    "width": 491,
+    "height": 379
+  },
+  "awards-certifications-111": {
+    "file": "assets/gallery/awards-certifications/111.png",
+    "thumbnail": "assets/gallery/awards-certifications/111-preview.webp",
+    "alt": "Gymnasium table tennis championship certificate in Georgian",
+    "width": 456,
+    "height": 679
+  },
+  "awards-certifications-112": {
+    "file": "assets/gallery/awards-certifications/112.png",
+    "thumbnail": "assets/gallery/awards-certifications/112-preview.webp",
+    "alt": "English translation of the table tennis certificate",
+    "width": 503,
+    "height": 626
+  },
+  "awards-certifications-113": {
+    "file": "assets/gallery/awards-certifications/113.png",
+    "thumbnail": "assets/gallery/awards-certifications/113-preview.webp",
+    "alt": "Children’s Archaeology program certificate in Georgian",
+    "width": 425,
+    "height": 350
+  },
+  "awards-certifications-114": {
+    "file": "assets/gallery/awards-certifications/114.png",
+    "thumbnail": "assets/gallery/awards-certifications/114-preview.webp",
+    "alt": "English translation of the Children’s Archaeology program certificate",
+    "width": 705,
+    "height": 471
+  },
+  "awards-certifications-115": {
+    "file": "assets/gallery/awards-certifications/115.png",
+    "thumbnail": "assets/gallery/awards-certifications/115-preview.webp",
+    "alt": "ArtDance diploma",
+    "width": 689,
+    "height": 484
+  },
+  "awards-certifications-116": {
+    "file": "assets/gallery/awards-certifications/116.png",
+    "thumbnail": "assets/gallery/awards-certifications/116-preview.webp",
+    "alt": "ArtDance diploma in English",
+    "width": 527,
+    "height": 368
+  },
+  "awards-certifications-117": {
+    "file": "assets/gallery/awards-certifications/117.png",
+    "thumbnail": "assets/gallery/awards-certifications/117-preview.webp",
+    "alt": "Framed arts diploma",
+    "width": 632,
+    "height": 451
+  },
+  "awards-certifications-118": {
+    "file": "assets/gallery/awards-certifications/118.png",
+    "thumbnail": "assets/gallery/awards-certifications/118-preview.webp",
+    "alt": "Baia in traditional Georgian costume outdoors",
+    "width": 640,
+    "height": 476
+  },
+  "awards-certifications-119": {
+    "file": "assets/gallery/awards-certifications/119.png",
+    "thumbnail": "assets/gallery/awards-certifications/119-preview.webp",
+    "alt": "Dance diploma with Georgian and Azerbaijani flags",
+    "width": 452,
+    "height": 620
+  },
+  "awards-certifications-12": {
+    "file": "assets/gallery/awards-certifications/12.jpg",
+    "thumbnail": "assets/gallery/awards-certifications/12-preview.webp",
+    "alt": "Alpha Chi induction certificate",
+    "width": 750,
+    "height": 578
+  },
+  "awards-certifications-120": {
+    "file": "assets/gallery/awards-certifications/120.png",
+    "thumbnail": "assets/gallery/awards-certifications/120-preview.webp",
+    "alt": "Dance competition diploma for a couple",
+    "width": 446,
+    "height": 615
+  },
+  "awards-certifications-121": {
+    "file": "assets/gallery/awards-certifications/121.png",
+    "thumbnail": "assets/gallery/awards-certifications/121-preview.webp",
+    "alt": "International dance competition diploma",
+    "width": 445,
+    "height": 616
+  },
+  "awards-certifications-13": {
+    "file": "assets/gallery/awards-certifications/13.jpg",
+    "thumbnail": "assets/gallery/awards-certifications/13-preview.webp",
+    "alt": "SWE Primera Engineers Scholarship certificate (2026)",
+    "width": 750,
+    "height": 578
+  },
+  "awards-certifications-14": {
+    "file": "assets/gallery/awards-certifications/14.png",
+    "thumbnail": "assets/gallery/awards-certifications/14-preview.webp",
+    "alt": "IEEE Ethics Competition certificate",
+    "width": 750,
+    "height": 578
+  },
+  "awards-certifications-15": {
+    "file": "assets/gallery/awards-certifications/15.png",
+    "thumbnail": "assets/gallery/awards-certifications/15-preview.webp",
+    "alt": "Manufacturing PA award certificate",
+    "width": 750,
+    "height": 578
+  },
+  "awards-certifications-16": {
+    "file": "assets/gallery/awards-certifications/16.png",
+    "thumbnail": "assets/gallery/awards-certifications/16-preview.webp",
+    "alt": "SWE Primera Engineers Scholarship certificate (2025)",
+    "width": 750,
+    "height": 555
+  },
+  "awards-certifications-17": {
+    "file": "assets/gallery/awards-certifications/17.png",
+    "thumbnail": "assets/gallery/awards-certifications/17-preview.webp",
+    "alt": "McNees Accelerator certificate",
+    "width": 750,
+    "height": 555
+  },
+  "awards-certifications-18": {
+    "file": "assets/gallery/awards-certifications/18.png",
+    "thumbnail": "assets/gallery/awards-certifications/18-preview.webp",
+    "alt": "International Electrical Engineering Conference certificate",
+    "width": 750,
+    "height": 487
+  },
+  "awards-certifications-19": {
+    "file": "assets/gallery/awards-certifications/19.png",
+    "thumbnail": "assets/gallery/awards-certifications/19-preview.webp",
+    "alt": "Biotech in Action certificate",
+    "width": 750,
+    "height": 486
+  },
+  "awards-certifications-2": {
+    "file": "assets/gallery/awards-certifications/2.jpg",
+    "thumbnail": "assets/gallery/awards-certifications/2-preview.webp",
+    "alt": "IEEE Ethics Competition award photo",
+    "width": 744,
+    "height": 750
+  },
+  "awards-certifications-20": {
+    "file": "assets/gallery/awards-certifications/20.png",
+    "thumbnail": "assets/gallery/awards-certifications/20-preview.webp",
+    "alt": "York College electrical engineering award certificate",
+    "width": 750,
+    "height": 580
+  },
+  "awards-certifications-21": {
+    "file": "assets/gallery/awards-certifications/21.png",
+    "thumbnail": "assets/gallery/awards-certifications/21-preview.webp",
+    "alt": "York College Residence Life Staff Member of the Month certificate",
+    "width": 750,
+    "height": 580
+  },
+  "awards-certifications-22": {
+    "file": "assets/gallery/awards-certifications/22.jpg",
+    "thumbnail": "assets/gallery/awards-certifications/22-preview.webp",
+    "alt": "Perkiomen attendance certificate",
+    "width": 750,
+    "height": 574
+  },
+  "awards-certifications-23": {
+    "file": "assets/gallery/awards-certifications/23.jpg",
+    "thumbnail": "assets/gallery/awards-certifications/23-preview.webp",
+    "alt": "Academic Gold Key diploma and medal",
+    "width": 750,
+    "height": 561
+  },
+  "awards-certifications-24": {
+    "file": "assets/gallery/awards-certifications/24.jpg",
+    "thumbnail": "assets/gallery/awards-certifications/24-preview.webp",
+    "alt": "Perkiomen varsity swimming most improved award",
+    "width": 750,
+    "height": 510
+  },
+  "awards-certifications-25": {
+    "file": "assets/gallery/awards-certifications/25.jpg",
+    "thumbnail": "assets/gallery/awards-certifications/25-preview.webp",
+    "alt": "Perkiomen trophy and school program",
+    "width": 750,
+    "height": 698
+  },
+  "awards-certifications-26": {
+    "file": "assets/gallery/awards-certifications/26.jpg",
+    "thumbnail": "assets/gallery/awards-certifications/26-preview.webp",
+    "alt": "Cum Laude Society certificate",
+    "width": 750,
+    "height": 573
+  },
+  "awards-certifications-27": {
+    "file": "assets/gallery/awards-certifications/27.jpg",
+    "thumbnail": "assets/gallery/awards-certifications/27-preview.webp",
+    "alt": "Perkiomen award certificate",
+    "width": 750,
+    "height": 560
+  },
+  "awards-certifications-28": {
+    "file": "assets/gallery/awards-certifications/28.jpg",
+    "thumbnail": "assets/gallery/awards-certifications/28-preview.webp",
+    "alt": "Perkiomen varsity award",
+    "width": 750,
+    "height": 582
+  },
+  "awards-certifications-29": {
+    "file": "assets/gallery/awards-certifications/29.jpg",
+    "thumbnail": "assets/gallery/awards-certifications/29-preview.webp",
+    "alt": "University of Pennsylvania Annual Brain Bee certificate",
+    "width": 750,
+    "height": 560
+  },
+  "awards-certifications-3": {
+    "file": "assets/gallery/awards-certifications/3.jpg",
+    "thumbnail": "assets/gallery/awards-certifications/3-preview.webp",
+    "alt": "Follow The Dream Miss Congeniality award",
+    "width": 744,
+    "height": 750
+  },
+  "awards-certifications-30": {
+    "file": "assets/gallery/awards-certifications/30.jpg",
+    "thumbnail": "assets/gallery/awards-certifications/30-preview.webp",
+    "alt": "Baia at Perkiomen graduation",
+    "width": 750,
+    "height": 405
+  },
+  "awards-certifications-31": {
+    "file": "assets/gallery/awards-certifications/31.jpg",
+    "thumbnail": "assets/gallery/awards-certifications/31-preview.webp",
+    "alt": "Baia holding a Perkiomen trophy",
+    "width": 658,
+    "height": 750
+  },
+  "awards-certifications-32": {
+    "file": "assets/gallery/awards-certifications/32.png",
+    "thumbnail": "assets/gallery/awards-certifications/32-preview.webp",
+    "alt": "Perkiomen student group",
+    "width": 656,
+    "height": 750
+  },
+  "awards-certifications-33": {
+    "file": "assets/gallery/awards-certifications/33.jpg",
+    "thumbnail": "assets/gallery/awards-certifications/33-preview.webp",
+    "alt": "ASSIST scholarship document",
+    "width": 474,
+    "height": 750
+  },
+  "awards-certifications-34": {
+    "file": "assets/gallery/awards-certifications/34.png",
+    "thumbnail": "assets/gallery/awards-certifications/34-preview.webp",
+    "alt": "Baia in Georgian dance attire",
+    "width": 535,
+    "height": 750
+  },
+  "awards-certifications-35": {
+    "file": "assets/gallery/awards-certifications/35.png",
+    "thumbnail": "assets/gallery/awards-certifications/35-preview.webp",
+    "alt": "Georgian Ministry of Education feature on Baia",
+    "width": 750,
+    "height": 422
+  },
+  "awards-certifications-36": {
+    "file": "assets/gallery/awards-certifications/36.png",
+    "thumbnail": "assets/gallery/awards-certifications/36-preview.webp",
+    "alt": "Ilia State University SaaS hackathon certificate",
+    "width": 750,
+    "height": 370
+  },
+  "awards-certifications-37": {
+    "file": "assets/gallery/awards-certifications/37.png",
+    "thumbnail": "assets/gallery/awards-certifications/37-preview.webp",
+    "alt": "Bu-Dget hackathon project slide",
+    "width": 750,
+    "height": 397
+  },
+  "awards-certifications-38": {
+    "file": "assets/gallery/awards-certifications/38.jpg",
+    "thumbnail": "assets/gallery/awards-certifications/38-preview.webp",
+    "alt": "SaaS hackathon teams and demos",
+    "width": 616,
+    "height": 750
+  },
+  "awards-certifications-39": {
+    "file": "assets/gallery/awards-certifications/39.jpg",
+    "thumbnail": "assets/gallery/awards-certifications/39-preview.webp",
+    "alt": "Digital Learning Day guest speaker certificate from the IIU Research Centre",
+    "width": 536,
+    "height": 750
+  },
+  "awards-certifications-4": {
+    "file": "assets/gallery/awards-certifications/4.jpg",
+    "thumbnail": "assets/gallery/awards-certifications/4-preview.webp",
+    "alt": "Engineering Society of York award presentation",
+    "width": 671,
+    "height": 671
+  },
+  "awards-certifications-40": {
+    "file": "assets/gallery/awards-certifications/40.png",
+    "thumbnail": "assets/gallery/awards-certifications/40-preview.webp",
+    "alt": "World Robot Olympiad certificate",
+    "width": 535,
+    "height": 750
+  },
+  "awards-certifications-41": {
+    "file": "assets/gallery/awards-certifications/41.jpg",
+    "thumbnail": "assets/gallery/awards-certifications/41-preview.webp",
+    "alt": "World Robot Olympiad participants at competition tables",
+    "width": 750,
+    "height": 518
+  },
+  "awards-certifications-42": {
+    "file": "assets/gallery/awards-certifications/42.jpg",
+    "thumbnail": "assets/gallery/awards-certifications/42-preview.webp",
+    "alt": "Baia and teammates at the World Robot Olympiad",
+    "width": 750,
+    "height": 471
+  },
+  "awards-certifications-43": {
+    "file": "assets/gallery/awards-certifications/43.jpg",
+    "thumbnail": "assets/gallery/awards-certifications/43-preview.webp",
+    "alt": "David Andguladze Art School music program certificate",
+    "width": 750,
+    "height": 490
+  },
+  "awards-certifications-44": {
+    "file": "assets/gallery/awards-certifications/44.jpg",
+    "thumbnail": "assets/gallery/awards-certifications/44-preview.webp",
+    "alt": "First-place Architecture and Engineering competition diploma in Georgian",
+    "width": 750,
+    "height": 539
+  },
+  "awards-certifications-45": {
+    "file": "assets/gallery/awards-certifications/45.jpg",
+    "thumbnail": "assets/gallery/awards-certifications/45-preview.webp",
+    "alt": "English translation of the Architecture and Engineering competition diploma",
+    "width": 671,
+    "height": 750
+  },
+  "awards-certifications-46": {
+    "file": "assets/gallery/awards-certifications/46.jpg",
+    "thumbnail": "assets/gallery/awards-certifications/46-preview.webp",
+    "alt": "STEP to the Future Ideathon certificate in Georgian",
+    "width": 750,
+    "height": 548
+  },
+  "awards-certifications-47": {
+    "file": "assets/gallery/awards-certifications/47.jpg",
+    "thumbnail": "assets/gallery/awards-certifications/47-preview.webp",
+    "alt": "English translation of the STEP to the Future Ideathon certificate",
+    "width": 750,
+    "height": 660
+  },
+  "awards-certifications-48": {
+    "file": "assets/gallery/awards-certifications/48.jpg",
+    "thumbnail": "assets/gallery/awards-certifications/48-preview.webp",
+    "alt": "Alexander Kartveli Association certificate of appreciation",
+    "width": 750,
+    "height": 544
+  },
+  "awards-certifications-49": {
+    "file": "assets/gallery/awards-certifications/49.jpg",
+    "thumbnail": "assets/gallery/awards-certifications/49-preview.webp",
+    "alt": "Georgian Model United Nations participation certificate",
+    "width": 750,
+    "height": 544
+  },
+  "awards-certifications-5": {
+    "file": "assets/gallery/awards-certifications/5.jpg",
+    "thumbnail": "assets/gallery/awards-certifications/5-preview.webp",
+    "alt": "SWE scholarship presentation",
+    "width": 750,
+    "height": 750
+  },
+  "awards-certifications-50": {
+    "file": "assets/gallery/awards-certifications/50.jpg",
+    "thumbnail": "assets/gallery/awards-certifications/50-preview.webp",
+    "alt": "Scientific Picnic certificate in Georgian",
+    "width": 554,
+    "height": 750
+  },
+  "awards-certifications-51": {
+    "file": "assets/gallery/awards-certifications/51.png",
+    "thumbnail": "assets/gallery/awards-certifications/51-preview.webp",
+    "alt": "International Masterclass in Particle Physics certificate",
+    "width": 559,
+    "height": 750
+  },
+  "awards-certifications-52": {
+    "file": "assets/gallery/awards-certifications/52.png",
+    "thumbnail": "assets/gallery/awards-certifications/52-preview.webp",
+    "alt": "Certificate for youth robotics outreach with deaf and hard-of-hearing students",
+    "width": 750,
+    "height": 534
+  },
+  "awards-certifications-53": {
+    "file": "assets/gallery/awards-certifications/53.jpg",
+    "thumbnail": "assets/gallery/awards-certifications/53-preview.webp",
+    "alt": "Cyber Security League Hackathon certificate in Georgian",
+    "width": 750,
+    "height": 546
+  },
+  "awards-certifications-54": {
+    "file": "assets/gallery/awards-certifications/54.jpg",
+    "thumbnail": "assets/gallery/awards-certifications/54-preview.webp",
+    "alt": "English translation of the Cyber Security League Hackathon certificate",
+    "width": 671,
+    "height": 750
+  },
+  "awards-certifications-55": {
+    "file": "assets/gallery/awards-certifications/55.jpg",
+    "thumbnail": "assets/gallery/awards-certifications/55-preview.webp",
+    "alt": "STEAM exhibition certificate",
+    "width": 750,
+    "height": 492
+  },
+  "awards-certifications-56": {
+    "file": "assets/gallery/awards-certifications/56.png",
+    "thumbnail": "assets/gallery/awards-certifications/56-preview.webp",
+    "alt": "STEAM exhibition photo",
+    "width": 750,
+    "height": 491
+  },
+  "awards-certifications-57": {
+    "file": "assets/gallery/awards-certifications/57.png",
+    "thumbnail": "assets/gallery/awards-certifications/57-preview.webp",
+    "alt": "Group at an early STEM event in Georgia",
+    "width": 750,
+    "height": 436
+  },
+  "awards-certifications-58": {
+    "file": "assets/gallery/awards-certifications/58.png",
+    "thumbnail": "assets/gallery/awards-certifications/58-preview.webp",
+    "alt": "LEGO Robotics Hackathon group",
+    "width": 750,
+    "height": 436
+  },
+  "awards-certifications-59": {
+    "file": "assets/gallery/awards-certifications/59.png",
+    "thumbnail": "assets/gallery/awards-certifications/59-preview.webp",
+    "alt": "LEGO robotics team and project display",
+    "width": 518,
+    "height": 587
+  },
+  "awards-certifications-6": {
+    "file": "assets/gallery/awards-certifications/6.jpg",
+    "thumbnail": "assets/gallery/awards-certifications/6-preview.webp",
+    "alt": "Women in Technology Scholarship announcement",
+    "width": 743,
+    "height": 750
+  },
+  "awards-certifications-60": {
+    "file": "assets/gallery/awards-certifications/60.png",
+    "thumbnail": "assets/gallery/awards-certifications/60-preview.webp",
+    "alt": "Robotics exhibition floor",
+    "width": 750,
+    "height": 488
+  },
+  "awards-certifications-61": {
+    "file": "assets/gallery/awards-certifications/61.png",
+    "thumbnail": "assets/gallery/awards-certifications/61-preview.webp",
+    "alt": "Robotics award group",
+    "width": 750,
+    "height": 621
+  },
+  "awards-certifications-62": {
+    "file": "assets/gallery/awards-certifications/62.jpg",
+    "thumbnail": "assets/gallery/awards-certifications/62-preview.webp",
+    "alt": "LEGO Robotics Hackathon participation certificate",
+    "width": 750,
+    "height": 515
+  },
+  "awards-certifications-63": {
+    "file": "assets/gallery/awards-certifications/63.png",
+    "thumbnail": "assets/gallery/awards-certifications/63-preview.webp",
+    "alt": "LEGO Robotics Hackathon prize certificate",
+    "width": 750,
+    "height": 512
+  },
+  "awards-certifications-64": {
+    "file": "assets/gallery/awards-certifications/64.jpg",
+    "thumbnail": "assets/gallery/awards-certifications/64-preview.webp",
+    "alt": "Tbilisi Classical Gymnasium academic merit certificate",
+    "width": 750,
+    "height": 582
+  },
+  "awards-certifications-65": {
+    "file": "assets/gallery/awards-certifications/65.jpg",
+    "thumbnail": "assets/gallery/awards-certifications/65-preview.webp",
+    "alt": "English translation of the Tbilisi Classical Gymnasium recognition",
+    "width": 750,
+    "height": 582
+  },
+  "awards-certifications-66": {
+    "file": "assets/gallery/awards-certifications/66.jpg",
+    "thumbnail": "assets/gallery/awards-certifications/66-preview.webp",
+    "alt": "School of Engineers certificate",
+    "width": 750,
+    "height": 518
+  },
+  "awards-certifications-67": {
+    "file": "assets/gallery/awards-certifications/67.png",
+    "thumbnail": "assets/gallery/awards-certifications/67-preview.webp",
+    "alt": "School of Engineers English certificate",
+    "width": 750,
+    "height": 518
+  },
+  "awards-certifications-68": {
+    "file": "assets/gallery/awards-certifications/68.png",
+    "thumbnail": "assets/gallery/awards-certifications/68-preview.webp",
+    "alt": "DigiEduHack participation certificate",
+    "width": 750,
+    "height": 560
+  },
+  "awards-certifications-69": {
+    "file": "assets/gallery/awards-certifications/69.png",
+    "thumbnail": "assets/gallery/awards-certifications/69-preview.webp",
+    "alt": "DigiEduHack teammate badge",
+    "width": 750,
+    "height": 471
+  },
+  "awards-certifications-7": {
+    "file": "assets/gallery/awards-certifications/7.jpg",
+    "thumbnail": "assets/gallery/awards-certifications/7-preview.webp",
+    "alt": "Women in Technology Scholarship recipients",
+    "width": 750,
+    "height": 535
+  },
+  "awards-certifications-70": {
+    "file": "assets/gallery/awards-certifications/70.jpg",
+    "thumbnail": "assets/gallery/awards-certifications/70-preview.webp",
+    "alt": "GeoLab Junior course certificate",
+    "width": 750,
+    "height": 550
+  },
+  "awards-certifications-71": {
+    "file": "assets/gallery/awards-certifications/71.jpg",
+    "thumbnail": "assets/gallery/awards-certifications/71-preview.webp",
+    "alt": "Game development course certificate",
+    "width": 750,
+    "height": 547
+  },
+  "awards-certifications-72": {
+    "file": "assets/gallery/awards-certifications/72.png",
+    "thumbnail": "assets/gallery/awards-certifications/72-preview.webp",
+    "alt": "Me and Summer writing competition diploma in Georgian",
+    "width": 483,
+    "height": 643
+  },
+  "awards-certifications-73": {
+    "file": "assets/gallery/awards-certifications/73.png",
+    "thumbnail": "assets/gallery/awards-certifications/73-preview.webp",
+    "alt": "English translation of the Me and Summer third-place diploma",
+    "width": 469,
+    "height": 626
+  },
+  "awards-certifications-74": {
+    "file": "assets/gallery/awards-certifications/74.jpg",
+    "thumbnail": "assets/gallery/awards-certifications/74-preview.webp",
+    "alt": "Georgian poetry competition certificate",
+    "width": 570,
+    "height": 750
+  },
+  "awards-certifications-75": {
+    "file": "assets/gallery/awards-certifications/75.jpg",
+    "thumbnail": "assets/gallery/awards-certifications/75-preview.webp",
+    "alt": "Hour of Code completion certificate",
+    "width": 750,
+    "height": 490
+  },
+  "awards-certifications-76": {
+    "file": "assets/gallery/awards-certifications/76.jpg",
+    "thumbnail": "assets/gallery/awards-certifications/76-preview.webp",
+    "alt": "Hour of Code award certificate",
+    "width": 750,
+    "height": 493
+  },
+  "awards-certifications-77": {
+    "file": "assets/gallery/awards-certifications/77.png",
+    "thumbnail": "assets/gallery/awards-certifications/77-preview.webp",
+    "alt": "Baia and teammates appearing on television",
+    "width": 750,
+    "height": 477
+  },
+  "awards-certifications-78": {
+    "file": "assets/gallery/awards-certifications/78.jpg",
+    "thumbnail": "assets/gallery/awards-certifications/78-preview.webp",
+    "alt": "Hour of Code event award photo",
+    "width": 750,
+    "height": 477
+  },
+  "awards-certifications-79": {
+    "file": "assets/gallery/awards-certifications/79.png",
+    "thumbnail": "assets/gallery/awards-certifications/79-preview.webp",
+    "alt": "Transformers hackathon mentor acknowledgement",
+    "width": 750,
+    "height": 505
+  },
+  "awards-certifications-8": {
+    "file": "assets/gallery/awards-certifications/8.jpg",
+    "thumbnail": "assets/gallery/awards-certifications/8-preview.webp",
+    "alt": "Baia at the Women in Technology awards",
+    "width": 750,
+    "height": 500
+  },
+  "awards-certifications-80": {
+    "file": "assets/gallery/awards-certifications/80.png",
+    "thumbnail": "assets/gallery/awards-certifications/80-preview.webp",
+    "alt": "English translation of mentor acknowledgement",
+    "width": 750,
+    "height": 563
+  },
+  "awards-certifications-81": {
+    "file": "assets/gallery/awards-certifications/81.png",
+    "thumbnail": "assets/gallery/awards-certifications/81-preview.webp",
+    "alt": "Computer Science Education Week acknowledgement",
+    "width": 610,
+    "height": 407
+  },
+  "awards-certifications-82": {
+    "file": "assets/gallery/awards-certifications/82.png",
+    "thumbnail": "assets/gallery/awards-certifications/82-preview.webp",
+    "alt": "English translation of education week acknowledgement",
+    "width": 750,
+    "height": 421
+  },
+  "awards-certifications-83": {
+    "file": "assets/gallery/awards-certifications/83.png",
+    "thumbnail": "assets/gallery/awards-certifications/83-preview.webp",
+    "alt": "Olympiad certificate",
+    "width": 572,
+    "height": 406
+  },
+  "awards-certifications-84": {
+    "file": "assets/gallery/awards-certifications/84.png",
+    "thumbnail": "assets/gallery/awards-certifications/84-preview.webp",
+    "alt": "English Olympiad deed",
+    "width": 750,
+    "height": 533
+  },
+  "awards-certifications-85": {
+    "file": "assets/gallery/awards-certifications/85.jpg",
+    "thumbnail": "assets/gallery/awards-certifications/85-preview.webp",
+    "alt": "FAB School mBot Simulator and mBlock training certificate",
+    "width": 750,
+    "height": 517
+  },
+  "awards-certifications-86": {
+    "file": "assets/gallery/awards-certifications/86.png",
+    "thumbnail": "assets/gallery/awards-certifications/86-preview.webp",
+    "alt": "English translation of the FAB School training certificate",
+    "width": 750,
+    "height": 520
+  },
+  "awards-certifications-87": {
+    "file": "assets/gallery/awards-certifications/87.jpg",
+    "thumbnail": "assets/gallery/awards-certifications/87-preview.webp",
+    "alt": "mBot Simulator Hackathon certificate in Georgian",
+    "width": 750,
+    "height": 518
+  },
+  "awards-certifications-88": {
+    "file": "assets/gallery/awards-certifications/88.png",
+    "thumbnail": "assets/gallery/awards-certifications/88-preview.webp",
+    "alt": "English translation of the mBot Simulator Hackathon certificate",
+    "width": 750,
+    "height": 517
+  },
+  "awards-certifications-89": {
+    "file": "assets/gallery/awards-certifications/89.png",
+    "thumbnail": "assets/gallery/awards-certifications/89-preview.webp",
+    "alt": "Leonardo da Vinci third-place award",
+    "width": 750,
+    "height": 538
+  },
+  "awards-certifications-9": {
+    "file": "assets/gallery/awards-certifications/9.jpg",
+    "thumbnail": "assets/gallery/awards-certifications/9-preview.webp",
+    "alt": "Women in Technology awards podium",
+    "width": 750,
+    "height": 512
+  },
+  "awards-certifications-90": {
+    "file": "assets/gallery/awards-certifications/90.png",
+    "thumbnail": "assets/gallery/awards-certifications/90-preview.webp",
+    "alt": "English translation of the Leonardo da Vinci award",
+    "width": 709,
+    "height": 505
+  },
+  "awards-certifications-91": {
+    "file": "assets/gallery/awards-certifications/91.png",
+    "thumbnail": "assets/gallery/awards-certifications/91-preview.webp",
+    "alt": "STEM event certificate",
+    "width": 750,
+    "height": 498
+  },
+  "awards-certifications-92": {
+    "file": "assets/gallery/awards-certifications/92.png",
+    "thumbnail": "assets/gallery/awards-certifications/92-preview.webp",
+    "alt": "STEM event English certificate",
+    "width": 710,
+    "height": 471
+  },
+  "awards-certifications-93": {
+    "file": "assets/gallery/awards-certifications/93.png",
+    "thumbnail": "assets/gallery/awards-certifications/93-preview.webp",
+    "alt": "STEM event participants with certificates",
+    "width": 750,
+    "height": 210
+  },
+  "awards-certifications-94": {
+    "file": "assets/gallery/awards-certifications/94.png",
+    "thumbnail": "assets/gallery/awards-certifications/94-preview.webp",
+    "alt": "Robotics camp certificate in Georgian",
+    "width": 661,
+    "height": 454
+  },
+  "awards-certifications-95": {
+    "file": "assets/gallery/awards-certifications/95.png",
+    "thumbnail": "assets/gallery/awards-certifications/95-preview.webp",
+    "alt": "English document for the robotics camp",
+    "width": 750,
+    "height": 511
+  },
+  "awards-certifications-96": {
+    "file": "assets/gallery/awards-certifications/96.png",
+    "thumbnail": "assets/gallery/awards-certifications/96-preview.webp",
+    "alt": "Future Expert in Cyber Security presenter certificate in Georgian",
+    "width": 750,
+    "height": 511
+  },
+  "awards-certifications-97": {
+    "file": "assets/gallery/awards-certifications/97.png",
+    "thumbnail": "assets/gallery/awards-certifications/97-preview.webp",
+    "alt": "English translation of the Future Expert in Cyber Security presenter certificate",
+    "width": 750,
+    "height": 512
+  },
+  "awards-certifications-98": {
+    "file": "assets/gallery/awards-certifications/98.png",
+    "thumbnail": "assets/gallery/awards-certifications/98-preview.webp",
+    "alt": "Schoolbook academic recognition in Georgian",
+    "width": 750,
+    "height": 533
+  },
+  "awards-certifications-99": {
+    "file": "assets/gallery/awards-certifications/99.png",
+    "thumbnail": "assets/gallery/awards-certifications/99-preview.webp",
+    "alt": "English translation of the Schoolbook academic recognition",
+    "width": 750,
+    "height": 526
+  },
+  "awards-certifications-banner-0": {
+    "file": "assets/gallery/awards-certifications/banner-0.jpg",
+    "thumbnail": "assets/gallery/awards-certifications/banner-0-preview.webp",
+    "alt": "Blue gradient from the original awards certifications page",
+    "width": 423,
+    "height": 750
+  },
+  "awards-certifications-carousel-0": {
+    "file": "assets/gallery/awards-certifications/carousel-0.jpg",
+    "thumbnail": "assets/gallery/awards-certifications/carousel-0-preview.webp",
+    "alt": "Baia receiving her Alpha Chi certificate on stage",
+    "width": 750,
+    "height": 422
+  },
+  "awards-certifications-carousel-1": {
+    "file": "assets/gallery/awards-certifications/carousel-1.jpg",
+    "thumbnail": "assets/gallery/awards-certifications/carousel-1-preview.webp",
+    "alt": "Baia speaking with a guest at the Alpha Chi event",
+    "width": 750,
+    "height": 500
+  },
+  "contact-links-banner-0": {
+    "file": "assets/gallery/contact-links/banner-0.jpg",
+    "thumbnail": "assets/gallery/contact-links/banner-0-preview.webp",
+    "alt": "Blue gradient from the original contact links page",
+    "width": 423,
+    "height": 750
+  },
+  "engineering-experience-0": {
+    "file": "assets/gallery/engineering-experience/0.png",
+    "thumbnail": "assets/gallery/engineering-experience/0-preview.webp",
+    "alt": "Georgian learning application research activity log",
+    "width": 750,
+    "height": 382
+  },
+  "engineering-experience-1": {
+    "file": "assets/gallery/engineering-experience/1.png",
+    "thumbnail": "assets/gallery/engineering-experience/1-preview.webp",
+    "alt": "Manufacturing PA research poster with kiosk and automation designs",
+    "width": 594,
+    "height": 750
+  },
+  "engineering-experience-10": {
+    "file": "assets/gallery/engineering-experience/10.jpg",
+    "thumbnail": "assets/gallery/engineering-experience/10-preview.webp",
+    "alt": "Original MedWheel logo",
+    "width": 441,
+    "height": 500
+  },
+  "engineering-experience-11": {
+    "file": "assets/gallery/engineering-experience/11.png",
+    "thumbnail": "assets/gallery/engineering-experience/11-preview.webp",
+    "alt": "McNees Accelerator team and certificates",
+    "width": 736,
+    "height": 750
+  },
+  "engineering-experience-12": {
+    "file": "assets/gallery/engineering-experience/12.png",
+    "thumbnail": "assets/gallery/engineering-experience/12-preview.webp",
+    "alt": "Space Spotter team holding the parking model",
+    "width": 750,
+    "height": 564
+  },
+  "engineering-experience-13": {
+    "file": "assets/gallery/engineering-experience/13.png",
+    "thumbnail": "assets/gallery/engineering-experience/13-preview.webp",
+    "alt": "Space Spotter working demonstration",
+    "width": 750,
+    "height": 474
+  },
+  "engineering-experience-14": {
+    "file": "assets/gallery/engineering-experience/14.png",
+    "thumbnail": "assets/gallery/engineering-experience/14-preview.webp",
+    "alt": "Engineering Design Competition team",
+    "width": 750,
+    "height": 563
+  },
+  "engineering-experience-15": {
+    "file": "assets/gallery/engineering-experience/15.png",
+    "thumbnail": "assets/gallery/engineering-experience/15-preview.webp",
+    "alt": "Mobile robot with distance sensors",
+    "width": 750,
+    "height": 483
+  },
+  "engineering-experience-16": {
+    "file": "assets/gallery/engineering-experience/16.png",
+    "thumbnail": "assets/gallery/engineering-experience/16-preview.webp",
+    "alt": "Electronics prototype at the engineering competition",
+    "width": 512,
+    "height": 750
+  },
+  "engineering-experience-17": {
+    "file": "assets/gallery/engineering-experience/17.png",
+    "thumbnail": "assets/gallery/engineering-experience/17-preview.webp",
+    "alt": "SaaS hackathon project and team",
+    "width": 515,
+    "height": 750
+  },
+  "engineering-experience-18": {
+    "file": "assets/gallery/engineering-experience/18.png",
+    "thumbnail": "assets/gallery/engineering-experience/18-preview.webp",
+    "alt": "Philadelphia Regional Brain Bee event",
+    "width": 750,
+    "height": 490
+  },
+  "engineering-experience-19": {
+    "file": "assets/gallery/engineering-experience/19.png",
+    "thumbnail": "assets/gallery/engineering-experience/19-preview.webp",
+    "alt": "Georgian Regional World Robot Olympiad photos",
+    "width": 750,
+    "height": 491
+  },
+  "engineering-experience-2": {
+    "file": "assets/gallery/engineering-experience/2.png",
+    "thumbnail": "assets/gallery/engineering-experience/2-preview.webp",
+    "alt": "Grease analysis kiosk monitoring interface",
+    "width": 750,
+    "height": 445
+  },
+  "engineering-experience-20": {
+    "file": "assets/gallery/engineering-experience/20.png",
+    "thumbnail": "assets/gallery/engineering-experience/20-preview.webp",
+    "alt": "Cybersecurity Hackathon participants",
+    "width": 750,
+    "height": 422
+  },
+  "engineering-experience-21": {
+    "file": "assets/gallery/engineering-experience/21.png",
+    "thumbnail": "assets/gallery/engineering-experience/21-preview.webp",
+    "alt": "LEGO Robotics Hackathon group",
+    "width": 750,
+    "height": 421
+  },
+  "engineering-experience-22": {
+    "file": "assets/gallery/engineering-experience/22.png",
+    "thumbnail": "assets/gallery/engineering-experience/22-preview.webp",
+    "alt": "Hour of Code prize team",
+    "width": 750,
+    "height": 570
+  },
+  "engineering-experience-23": {
+    "file": "assets/gallery/engineering-experience/23.png",
+    "thumbnail": "assets/gallery/engineering-experience/23-preview.webp",
+    "alt": "Hour of Code certificate",
+    "width": 750,
+    "height": 571
+  },
+  "engineering-experience-24": {
+    "file": "assets/gallery/engineering-experience/24.png",
+    "thumbnail": "assets/gallery/engineering-experience/24-preview.webp",
+    "alt": "DigiEduHack certificate",
+    "width": 750,
+    "height": 467
+  },
+  "engineering-experience-25": {
+    "file": "assets/gallery/engineering-experience/25.png",
+    "thumbnail": "assets/gallery/engineering-experience/25-preview.webp",
+    "alt": "mBot Simulator Hackathon certificate",
+    "width": 750,
+    "height": 465
+  },
+  "engineering-experience-26": {
+    "file": "assets/gallery/engineering-experience/26.png",
+    "thumbnail": "assets/gallery/engineering-experience/26-preview.webp",
+    "alt": "Robotics Club group and projects",
+    "width": 750,
+    "height": 615
+  },
+  "engineering-experience-27": {
+    "file": "assets/gallery/engineering-experience/27.png",
+    "thumbnail": "assets/gallery/engineering-experience/27-preview.webp",
+    "alt": "Baia and teammates building hardware",
+    "width": 750,
+    "height": 616
+  },
+  "engineering-experience-28": {
+    "file": "assets/gallery/engineering-experience/28.png",
+    "thumbnail": "assets/gallery/engineering-experience/28-preview.webp",
+    "alt": "AutoGarden team at work",
+    "width": 750,
+    "height": 721
+  },
+  "engineering-experience-29": {
+    "file": "assets/gallery/engineering-experience/29.png",
+    "thumbnail": "assets/gallery/engineering-experience/29-preview.webp",
+    "alt": "AutoGarden growing setup under lights",
+    "width": 750,
+    "height": 410
+  },
+  "engineering-experience-3": {
+    "file": "assets/gallery/engineering-experience/3.jpg",
+    "thumbnail": "assets/gallery/engineering-experience/3-preview.webp",
+    "alt": "MRG Laboratories co-op team",
+    "width": 646,
+    "height": 533
+  },
+  "engineering-experience-30": {
+    "file": "assets/gallery/engineering-experience/30.png",
+    "thumbnail": "assets/gallery/engineering-experience/30-preview.webp",
+    "alt": "Roboto-Musician recognition ceremony",
+    "width": 750,
+    "height": 356
+  },
+  "engineering-experience-31": {
+    "file": "assets/gallery/engineering-experience/31.png",
+    "thumbnail": "assets/gallery/engineering-experience/31-preview.webp",
+    "alt": "Roboto-Musician exhibition demonstration",
+    "width": 750,
+    "height": 239
+  },
+  "engineering-experience-32": {
+    "file": "assets/gallery/engineering-experience/32.png",
+    "thumbnail": "assets/gallery/engineering-experience/32-preview.webp",
+    "alt": "Baia and teammates speaking on television",
+    "width": 750,
+    "height": 421
+  },
+  "engineering-experience-33": {
+    "file": "assets/gallery/engineering-experience/33.png",
+    "thumbnail": "assets/gallery/engineering-experience/33-preview.webp",
+    "alt": "Wide view of the television segment",
+    "width": 750,
+    "height": 421
+  },
+  "engineering-experience-34": {
+    "file": "assets/gallery/engineering-experience/34.png",
+    "thumbnail": "assets/gallery/engineering-experience/34-preview.webp",
+    "alt": "Photoresistor PCB traces and component footprints",
+    "width": 655,
+    "height": 645
+  },
+  "engineering-experience-35": {
+    "file": "assets/gallery/engineering-experience/35.png",
+    "thumbnail": "assets/gallery/engineering-experience/35-preview.webp",
+    "alt": "Photoresistor circuit board model",
+    "width": 696,
+    "height": 685
+  },
+  "engineering-experience-4": {
+    "file": "assets/gallery/engineering-experience/4.png",
+    "thumbnail": "assets/gallery/engineering-experience/4-preview.webp",
+    "alt": "First MRG Laboratories co-op poster with the analyzer schematic and board model",
+    "width": 750,
+    "height": 498
+  },
+  "engineering-experience-5": {
+    "file": "assets/gallery/engineering-experience/5.jpg",
+    "thumbnail": "assets/gallery/engineering-experience/5-preview.webp",
+    "alt": "Baia presenting the automated grease analysis poster",
+    "width": 750,
+    "height": 468
+  },
+  "engineering-experience-6": {
+    "file": "assets/gallery/engineering-experience/6.jpg",
+    "thumbnail": "assets/gallery/engineering-experience/6-preview.webp",
+    "alt": "IEEE Ethics Competition group receiving awards",
+    "width": 750,
+    "height": 668
+  },
+  "engineering-experience-7": {
+    "file": "assets/gallery/engineering-experience/7.png",
+    "thumbnail": "assets/gallery/engineering-experience/7-preview.webp",
+    "alt": "MedWheel prototype with the medication wheel and companion interfaces",
+    "width": 750,
+    "height": 533
+  },
+  "engineering-experience-8": {
+    "file": "assets/gallery/engineering-experience/8.png",
+    "thumbnail": "assets/gallery/engineering-experience/8-preview.webp",
+    "alt": "MedWheel hackathon team",
+    "width": 750,
+    "height": 500
+  },
+  "engineering-experience-9": {
+    "file": "assets/gallery/engineering-experience/9.gif",
+    "thumbnail": "assets/gallery/engineering-experience/9-preview.webp",
+    "alt": "Original animated MedWheel design",
+    "width": 750,
+    "height": 408
+  },
+  "engineering-experience-banner-0": {
+    "file": "assets/gallery/engineering-experience/banner-0.png",
+    "thumbnail": "assets/gallery/engineering-experience/banner-0-preview.webp",
+    "alt": "Programming workspace from the original engineering experience page",
+    "width": 750,
+    "height": 385
+  },
+  "engineering-experience-carousel-0": {
+    "file": "assets/gallery/engineering-experience/carousel-0.png",
+    "thumbnail": "assets/gallery/engineering-experience/carousel-0-preview.webp",
+    "alt": "Georgian learning platform dashboard",
+    "width": 750,
+    "height": 738
+  },
+  "engineering-experience-carousel-1": {
+    "file": "assets/gallery/engineering-experience/carousel-1.png",
+    "thumbnail": "assets/gallery/engineering-experience/carousel-1-preview.webp",
+    "alt": "Georgian alphabet learning modules",
+    "width": 750,
+    "height": 745
+  },
+  "engineering-experience-carousel-2": {
+    "file": "assets/gallery/engineering-experience/carousel-2.png",
+    "thumbnail": "assets/gallery/engineering-experience/carousel-2-preview.webp",
+    "alt": "Georgian alphabet reference chart",
+    "width": 750,
+    "height": 408
+  },
+  "engineering-experience-carousel-3": {
+    "file": "assets/gallery/engineering-experience/carousel-3.png",
+    "thumbnail": "assets/gallery/engineering-experience/carousel-3-preview.webp",
+    "alt": "Georgian letter recognition exercise",
+    "width": 652,
+    "height": 750
+  },
+  "engineering-experience-carousel-4": {
+    "file": "assets/gallery/engineering-experience/carousel-4.png",
+    "thumbnail": "assets/gallery/engineering-experience/carousel-4-preview.webp",
+    "alt": "Practice with Georgian letter sounds",
+    "width": 713,
+    "height": 750
+  },
+  "engineering-experience-carousel-5": {
+    "file": "assets/gallery/engineering-experience/carousel-5.png",
+    "thumbnail": "assets/gallery/engineering-experience/carousel-5-preview.webp",
+    "alt": "Georgian vocabulary lesson list",
+    "width": 750,
+    "height": 737
+  },
+  "engineering-experience-carousel-6": {
+    "file": "assets/gallery/engineering-experience/carousel-6.png",
+    "thumbnail": "assets/gallery/engineering-experience/carousel-6-preview.webp",
+    "alt": "Feedback after an incorrect response",
+    "width": 750,
+    "height": 739
+  },
+  "engineering-experience-carousel-7": {
+    "file": "assets/gallery/engineering-experience/carousel-7.png",
+    "thumbnail": "assets/gallery/engineering-experience/carousel-7-preview.webp",
+    "alt": "Listen and type exercise",
+    "width": 750,
+    "height": 707
+  },
+  "home-about-me-0": {
+    "file": "assets/gallery/home-about-me/0.jpg",
+    "thumbnail": "assets/gallery/home-about-me/0-preview.webp",
+    "alt": "Baia Grdzelishvili at a computer in the engineering lab",
+    "width": 750,
+    "height": 713
+  },
+  "home-about-me-banner-0": {
+    "file": "assets/gallery/home-about-me/banner-0.jpg",
+    "thumbnail": "assets/gallery/home-about-me/banner-0-preview.webp",
+    "alt": "Red banner from the original home about me page",
+    "width": 563,
+    "height": 750
+  },
+  "leadership-0": {
+    "file": "assets/gallery/leadership/0.png",
+    "thumbnail": "assets/gallery/leadership/0-preview.webp",
+    "alt": "Engineering Design Competition poster",
+    "width": 599,
+    "height": 750
+  },
+  "leadership-1": {
+    "file": "assets/gallery/leadership/1.png",
+    "thumbnail": "assets/gallery/leadership/1-preview.webp",
+    "alt": "YCP Hacks event poster",
+    "width": 488,
+    "height": 606
+  },
+  "leadership-10": {
+    "file": "assets/gallery/leadership/10.png",
+    "thumbnail": "assets/gallery/leadership/10-preview.webp",
+    "alt": "Baia working at a Robotics Club event",
+    "width": 504,
+    "height": 518
+  },
+  "leadership-11": {
+    "file": "assets/gallery/leadership/11.png",
+    "thumbnail": "assets/gallery/leadership/11-preview.webp",
+    "alt": "Tech Tinkers participants with their projects",
+    "width": 750,
+    "height": 437
+  },
+  "leadership-12": {
+    "file": "assets/gallery/leadership/12.png",
+    "thumbnail": "assets/gallery/leadership/12-preview.webp",
+    "alt": "Tech Tinkers workshop classroom",
+    "width": 750,
+    "height": 437
+  },
+  "leadership-13": {
+    "file": "assets/gallery/leadership/13.jpg",
+    "thumbnail": "assets/gallery/leadership/13-preview.webp",
+    "alt": "Baia with her Manufacturing PA poster",
+    "width": 750,
+    "height": 502
+  },
+  "leadership-14": {
+    "file": "assets/gallery/leadership/14.jpg",
+    "thumbnail": "assets/gallery/leadership/14-preview.webp",
+    "alt": "IEEE conference team at Stony Brook University",
+    "width": 750,
+    "height": 422
+  },
+  "leadership-15": {
+    "file": "assets/gallery/leadership/15.jpg",
+    "thumbnail": "assets/gallery/leadership/15-preview.webp",
+    "alt": "Participants at Hellenic Mediterranean University’s International Week",
+    "width": 750,
+    "height": 421
+  },
+  "leadership-16": {
+    "file": "assets/gallery/leadership/16.png",
+    "thumbnail": "assets/gallery/leadership/16-preview.webp",
+    "alt": "Women in STEM Conference group, 2024",
+    "width": 750,
+    "height": 421
+  },
+  "leadership-17": {
+    "file": "assets/gallery/leadership/17.png",
+    "thumbnail": "assets/gallery/leadership/17-preview.webp",
+    "alt": "Women in STEM Conference audience, 2025",
+    "width": 750,
+    "height": 421
+  },
+  "leadership-18": {
+    "file": "assets/gallery/leadership/18.jpg",
+    "thumbnail": "assets/gallery/leadership/18-preview.webp",
+    "alt": "WISE Conference participants",
+    "width": 750,
+    "height": 421
+  },
+  "leadership-19": {
+    "file": "assets/gallery/leadership/19.png",
+    "thumbnail": "assets/gallery/leadership/19-preview.webp",
+    "alt": "Georgian Model United Nations group",
+    "width": 750,
+    "height": 418
+  },
+  "leadership-2": {
+    "file": "assets/gallery/leadership/2.png",
+    "thumbnail": "assets/gallery/leadership/2-preview.webp",
+    "alt": "IEEE conference participants at a workshop",
+    "width": 750,
+    "height": 424
+  },
+  "leadership-20": {
+    "file": "assets/gallery/leadership/20.jpg",
+    "thumbnail": "assets/gallery/leadership/20-preview.webp",
+    "alt": "Bakuriani summer camp group photo",
+    "width": 750,
+    "height": 421
+  },
+  "leadership-21": {
+    "file": "assets/gallery/leadership/21.jpg",
+    "thumbnail": "assets/gallery/leadership/21-preview.webp",
+    "alt": "Robotics demonstration at Bakuriani",
+    "width": 627,
+    "height": 352
+  },
+  "leadership-22": {
+    "file": "assets/gallery/leadership/22.jpg",
+    "thumbnail": "assets/gallery/leadership/22-preview.webp",
+    "alt": "Tech Tinkers classroom and demonstration",
+    "width": 750,
+    "height": 421
+  },
+  "leadership-23": {
+    "file": "assets/gallery/leadership/23.jpg",
+    "thumbnail": "assets/gallery/leadership/23-preview.webp",
+    "alt": "Tech Tinkers presenters and participants",
+    "width": 750,
+    "height": 421
+  },
+  "leadership-24": {
+    "file": "assets/gallery/leadership/24.png",
+    "thumbnail": "assets/gallery/leadership/24-preview.webp",
+    "alt": "Programming class at American Corner",
+    "width": 750,
+    "height": 727
+  },
+  "leadership-25": {
+    "file": "assets/gallery/leadership/25.png",
+    "thumbnail": "assets/gallery/leadership/25-preview.webp",
+    "alt": "Learners working at American Corner",
+    "width": 750,
+    "height": 727
+  },
+  "leadership-26": {
+    "file": "assets/gallery/leadership/26.png",
+    "thumbnail": "assets/gallery/leadership/26-preview.webp",
+    "alt": "American Corner participants and instructors",
+    "width": 750,
+    "height": 724
+  },
+  "leadership-27": {
+    "file": "assets/gallery/leadership/27.jpg",
+    "thumbnail": "assets/gallery/leadership/27-preview.webp",
+    "alt": "Course redesign committee outside the engineering center",
+    "width": 512,
+    "height": 269
+  },
+  "leadership-28": {
+    "file": "assets/gallery/leadership/28.png",
+    "thumbnail": "assets/gallery/leadership/28-preview.webp",
+    "alt": "Course redesign group in the engineering center",
+    "width": 750,
+    "height": 637
+  },
+  "leadership-29": {
+    "file": "assets/gallery/leadership/29.png",
+    "thumbnail": "assets/gallery/leadership/29-preview.webp",
+    "alt": "Technovation Girls event audience",
+    "width": 750,
+    "height": 488
+  },
+  "leadership-3": {
+    "file": "assets/gallery/leadership/3.png",
+    "thumbnail": "assets/gallery/leadership/3-preview.webp",
+    "alt": "IEEE challenge group photo",
+    "width": 750,
+    "height": 424
+  },
+  "leadership-30": {
+    "file": "assets/gallery/leadership/30.png",
+    "thumbnail": "assets/gallery/leadership/30-preview.webp",
+    "alt": "Baia speaking at Technovation Girls",
+    "width": 750,
+    "height": 488
+  },
+  "leadership-4": {
+    "file": "assets/gallery/leadership/4.png",
+    "thumbnail": "assets/gallery/leadership/4-preview.webp",
+    "alt": "IEEE exhibition photo",
+    "width": 750,
+    "height": 425
+  },
+  "leadership-5": {
+    "file": "assets/gallery/leadership/5.png",
+    "thumbnail": "assets/gallery/leadership/5-preview.webp",
+    "alt": "Tech Expo displays",
+    "width": 750,
+    "height": 561
+  },
+  "leadership-6": {
+    "file": "assets/gallery/leadership/6.jpg",
+    "thumbnail": "assets/gallery/leadership/6-preview.webp",
+    "alt": "Baia visiting an engineering school",
+    "width": 750,
+    "height": 584
+  },
+  "leadership-7": {
+    "file": "assets/gallery/leadership/7.jpg",
+    "thumbnail": "assets/gallery/leadership/7-preview.webp",
+    "alt": "Engineering lecture audience",
+    "width": 750,
+    "height": 578
+  },
+  "leadership-8": {
+    "file": "assets/gallery/leadership/8.png",
+    "thumbnail": "assets/gallery/leadership/8-preview.webp",
+    "alt": "Robotics Club participants at a build table",
+    "width": 750,
+    "height": 444
+  },
+  "leadership-9": {
+    "file": "assets/gallery/leadership/9.png",
+    "thumbnail": "assets/gallery/leadership/9-preview.webp",
+    "alt": "Robotics Club group at an event",
+    "width": 746,
+    "height": 560
+  },
+  "leadership-banner-0": {
+    "file": "assets/gallery/leadership/banner-0.jpg",
+    "thumbnail": "assets/gallery/leadership/banner-0-preview.webp",
+    "alt": "Electrical transmission tower illustration from the original leadership page",
+    "width": 750,
+    "height": 392
+  },
+  "leadership-carousel-0": {
+    "file": "assets/gallery/leadership/carousel-0.png",
+    "thumbnail": "assets/gallery/leadership/carousel-0-preview.webp",
+    "alt": "Arduino workshop flyer",
+    "width": 579,
+    "height": 750
+  },
+  "leadership-carousel-1": {
+    "file": "assets/gallery/leadership/carousel-1.png",
+    "thumbnail": "assets/gallery/leadership/carousel-1-preview.webp",
+    "alt": "MIDI workshop flyer",
+    "width": 530,
+    "height": 750
+  },
+  "leadership-carousel-10": {
+    "file": "assets/gallery/leadership/carousel-10.jpg",
+    "thumbnail": "assets/gallery/leadership/carousel-10-preview.webp",
+    "alt": "Group inside a United Nations chamber",
+    "width": 750,
+    "height": 500
+  },
+  "leadership-carousel-11": {
+    "file": "assets/gallery/leadership/carousel-11.jpg",
+    "thumbnail": "assets/gallery/leadership/carousel-11-preview.webp",
+    "alt": "Baia outside the Palais des Nations",
+    "width": 422,
+    "height": 750
+  },
+  "leadership-carousel-12": {
+    "file": "assets/gallery/leadership/carousel-12.jpg",
+    "thumbnail": "assets/gallery/leadership/carousel-12-preview.webp",
+    "alt": "Group outside a glass building in Geneva",
+    "width": 562,
+    "height": 750
+  },
+  "leadership-carousel-13": {
+    "file": "assets/gallery/leadership/carousel-13.jpg",
+    "thumbnail": "assets/gallery/leadership/carousel-13-preview.webp",
+    "alt": "IEEE conference student group",
+    "width": 750,
+    "height": 607
+  },
+  "leadership-carousel-14": {
+    "file": "assets/gallery/leadership/carousel-14.jpg",
+    "thumbnail": "assets/gallery/leadership/carousel-14-preview.webp",
+    "alt": "Baia outside the conference venue",
+    "width": 422,
+    "height": 750
+  },
+  "leadership-carousel-15": {
+    "file": "assets/gallery/leadership/carousel-15.jpg",
+    "thumbnail": "assets/gallery/leadership/carousel-15-preview.webp",
+    "alt": "Conference group in the exhibition hall",
+    "width": 750,
+    "height": 563
+  },
+  "leadership-carousel-16": {
+    "file": "assets/gallery/leadership/carousel-16.jpg",
+    "thumbnail": "assets/gallery/leadership/carousel-16-preview.webp",
+    "alt": "IEEE Ethics Competition award photo",
+    "width": 750,
+    "height": 563
+  },
+  "leadership-carousel-17": {
+    "file": "assets/gallery/leadership/carousel-17.jpg",
+    "thumbnail": "assets/gallery/leadership/carousel-17-preview.webp",
+    "alt": "Robotics teacher training camp group on outdoor steps",
+    "width": 750,
+    "height": 563
+  },
+  "leadership-carousel-18": {
+    "file": "assets/gallery/leadership/carousel-18.jpg",
+    "thumbnail": "assets/gallery/leadership/carousel-18-preview.webp",
+    "alt": "Robotics teacher training camp group outdoors",
+    "width": 750,
+    "height": 563
+  },
+  "leadership-carousel-19": {
+    "file": "assets/gallery/leadership/carousel-19.jpg",
+    "thumbnail": "assets/gallery/leadership/carousel-19-preview.webp",
+    "alt": "Teacher training camp certificate presentation",
+    "width": 750,
+    "height": 563
+  },
+  "leadership-carousel-2": {
+    "file": "assets/gallery/leadership/carousel-2.jpg",
+    "thumbnail": "assets/gallery/leadership/carousel-2-preview.webp",
+    "alt": "Tea Time with the Professors group",
+    "width": 750,
+    "height": 422
+  },
+  "leadership-carousel-20": {
+    "file": "assets/gallery/leadership/carousel-20.jpg",
+    "thumbnail": "assets/gallery/leadership/carousel-20-preview.webp",
+    "alt": "Participants working with robotics kits",
+    "width": 750,
+    "height": 563
+  },
+  "leadership-carousel-21": {
+    "file": "assets/gallery/leadership/carousel-21.jpg",
+    "thumbnail": "assets/gallery/leadership/carousel-21-preview.webp",
+    "alt": "Baia speaking at the teacher training camp",
+    "width": 750,
+    "height": 500
+  },
+  "leadership-carousel-22": {
+    "file": "assets/gallery/leadership/carousel-22.jpg",
+    "thumbnail": "assets/gallery/leadership/carousel-22-preview.webp",
+    "alt": "Teacher training camp classroom",
+    "width": 750,
+    "height": 500
+  },
+  "leadership-carousel-23": {
+    "file": "assets/gallery/leadership/carousel-23.jpg",
+    "thumbnail": "assets/gallery/leadership/carousel-23-preview.webp",
+    "alt": "Workshop participants discussing a build",
+    "width": 750,
+    "height": 500
+  },
+  "leadership-carousel-24": {
+    "file": "assets/gallery/leadership/carousel-24.jpg",
+    "thumbnail": "assets/gallery/leadership/carousel-24-preview.webp",
+    "alt": "Speaker at the training camp",
+    "width": 562,
+    "height": 750
+  },
+  "leadership-carousel-25": {
+    "file": "assets/gallery/leadership/carousel-25.jpg",
+    "thumbnail": "assets/gallery/leadership/carousel-25-preview.webp",
+    "alt": "Participants programming a robot",
+    "width": 750,
+    "height": 500
+  },
+  "leadership-carousel-26": {
+    "file": "assets/gallery/leadership/carousel-26.jpg",
+    "thumbnail": "assets/gallery/leadership/carousel-26-preview.webp",
+    "alt": "Training camp attendees outside",
+    "width": 750,
+    "height": 503
+  },
+  "leadership-carousel-27": {
+    "file": "assets/gallery/leadership/carousel-27.jpg",
+    "thumbnail": "assets/gallery/leadership/carousel-27-preview.webp",
+    "alt": "Attendees working with electronics at the camp",
+    "width": 750,
+    "height": 563
+  },
+  "leadership-carousel-3": {
+    "file": "assets/gallery/leadership/carousel-3.jpg",
+    "thumbnail": "assets/gallery/leadership/carousel-3-preview.webp",
+    "alt": "Tea Time with the Professors classroom",
+    "width": 750,
+    "height": 422
+  },
+  "leadership-carousel-4": {
+    "file": "assets/gallery/leadership/carousel-4.jpg",
+    "thumbnail": "assets/gallery/leadership/carousel-4-preview.webp",
+    "alt": "Group outside the Globe at CERN",
+    "width": 750,
+    "height": 563
+  },
+  "leadership-carousel-5": {
+    "file": "assets/gallery/leadership/carousel-5.jpg",
+    "thumbnail": "assets/gallery/leadership/carousel-5-preview.webp",
+    "alt": "CERN equipment exhibit",
+    "width": 750,
+    "height": 422
+  },
+  "leadership-carousel-6": {
+    "file": "assets/gallery/leadership/carousel-6.jpg",
+    "thumbnail": "assets/gallery/leadership/carousel-6-preview.webp",
+    "alt": "Inside the Globe of Science and Innovation",
+    "width": 750,
+    "height": 422
+  },
+  "leadership-carousel-7": {
+    "file": "assets/gallery/leadership/carousel-7.jpg",
+    "thumbnail": "assets/gallery/leadership/carousel-7-preview.webp",
+    "alt": "Baia at an interactive CERN exhibition",
+    "width": 750,
+    "height": 422
+  },
+  "leadership-carousel-8": {
+    "file": "assets/gallery/leadership/carousel-8.jpg",
+    "thumbnail": "assets/gallery/leadership/carousel-8-preview.webp",
+    "alt": "Group outside a CERN building",
+    "width": 750,
+    "height": 563
+  },
+  "leadership-carousel-9": {
+    "file": "assets/gallery/leadership/carousel-9.jpg",
+    "thumbnail": "assets/gallery/leadership/carousel-9-preview.webp",
+    "alt": "CERN outdoor equipment display",
+    "width": 750,
+    "height": 422
+  },
+  "professional-0": {
+    "file": "assets/gallery/professional/0.jpg",
+    "thumbnail": "assets/gallery/professional/0-preview.webp",
+    "alt": "Baia at a computer in the engineering lab",
+    "width": 750,
+    "height": 718
+  },
+  "professional-1": {
+    "file": "assets/gallery/professional/1.png",
+    "thumbnail": "assets/gallery/professional/1-preview.webp",
+    "alt": "Baia outside the Appell Life Sciences building at York College",
+    "width": 750,
+    "height": 605
+  },
+  "professional-2": {
+    "file": "assets/gallery/professional/2.png",
+    "thumbnail": "assets/gallery/professional/2-preview.webp",
+    "alt": "Baia and teammates holding McNees Accelerator certificates",
+    "width": 750,
+    "height": 673
+  },
+  "professional-banner-0": {
+    "file": "assets/gallery/professional/banner-0.jpg",
+    "thumbnail": "assets/gallery/professional/banner-0-preview.webp",
+    "alt": "Blue gradient from the original professional page",
+    "width": 423,
+    "height": 750
+  }
+}

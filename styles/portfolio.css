@@ -1,0 +1,121 @@
+.portfolio-intro::after {
+  background: linear-gradient(100deg, #18131af7 0%, #18131ae8 46%, #18131aaf 100%);
+}
+
+.portfolio-intro > .wrap {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, .57fr);
+  gap: clamp(24px, 5vw, 76px);
+  align-items: center;
+  padding-block: clamp(29px, 4vw, 58px);
+}
+
+.portfolio-intro h1 { font-size: clamp(2.8rem, 5vw, 4.65rem); }
+.portfolio-intro h1::after { margin-top: 16px; }
+
+.portfolio-lede {
+  max-width: 55ch;
+  margin-top: 16px;
+  color: #f3e9ed;
+  font-size: clamp(1rem, 1.5vw, 1.18rem);
+}
+
+.portfolio-portrait {
+  width: 100%;
+  aspect-ratio: 1.86;
+  height: auto;
+  object-fit: cover;
+  object-position: center 43%;
+  border: 1px solid #ffffff46;
+  border-radius: var(--radius);
+}
+.leadership-page .portfolio-portrait { aspect-ratio: 1.5; object-position: center 30%; }
+
+.portfolio-section > header { margin-bottom: clamp(23px, 3vw, 39px); }
+.portfolio-section > header p { margin-top: 9px; }
+.portfolio-section h3 { font-size: clamp(1.25rem, 2.15vw, 1.72rem); }
+.portfolio-section .eyebrow + h3 { margin-top: 8px; }
+
+.portfolio-feature {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr);
+  gap: clamp(22px, 5vw, 66px);
+  align-items: start;
+}
+
+.portfolio-feature + .portfolio-feature {
+  margin-top: 30px;
+  border-top: 1px solid var(--line);
+  padding-top: 30px;
+}
+
+.portfolio-feature > .media-gallery { margin-top: 0; }
+
+.portfolio-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(14px, 2vw, 26px);
+}
+
+.portfolio-grid.three-columns {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.portfolio-card {
+  min-width: 0;
+  padding: clamp(16px, 2.1vw, 28px);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--white);
+}
+
+.portfolio-card > .media-gallery:first-child { margin-top: 0; }
+.portfolio-card > .media-gallery + .prose { margin-top: 18px; }
+.portfolio-card .carousel-track img { height: clamp(175px, 23vw, 275px); }
+.portfolio-card h3 + p { margin-top: 10px; }
+
+.portfolio-subsection { margin-top: clamp(28px, 4vw, 48px); }
+.portfolio-list { margin-top: 14px; }
+.portfolio-list > .detail-panel > summary { padding-block: 12px; }
+
+.portfolio-meta {
+  display: block;
+  margin-top: 2px;
+  color: var(--muted);
+  font-size: .9rem;
+  font-weight: 450;
+}
+
+.role-history {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  list-style: none;
+  border-block: 1px solid var(--line);
+  margin: 24px 0 0;
+  padding: 0;
+}
+
+.role-history li { padding: 16px clamp(10px, 2vw, 26px); }
+.role-history li:first-child { padding-left: 0; }
+.role-history li + li { border-inline-start: 1px solid var(--line); }
+.role-history .eyebrow { margin-bottom: 4px; }
+
+@media (max-width: 860px) {
+  .portfolio-grid.three-columns { grid-template-columns: minmax(0, 1fr); }
+}
+
+@media (max-width: 760px) {
+  .portfolio-intro > .wrap, .portfolio-feature, .portfolio-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .portfolio-portrait { max-width: 470px; }
+  .portfolio-intro > .wrap { gap: 19px; }
+}
+
+@media (max-width: 480px) {
+  .role-history { grid-template-columns: minmax(0, 1fr); }
+  .role-history li, .role-history li:first-child { padding: 10px 0; }
+  .role-history li + li { border-inline-start: 0; border-top: 1px solid var(--line); }
+  .role-history .eyebrow { margin: 0; }
+  .role-history li { display: grid; grid-template-columns: 6rem 1fr; gap: 10px; align-items: center; }
+}

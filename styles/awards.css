@@ -1,0 +1,31 @@
+.award-section { max-width: 980px; }
+.award-count {
+  margin-top: 10px;
+  color: var(--muted);
+  font: 500 .78rem/1.4 var(--mono);
+}
+.award-list { margin-top: 18px; border-top: 1px solid var(--line); }
+.award-list > li { border-bottom: 1px solid var(--line); }
+.award-list .detail-panel { border: 0; }
+.award-list .detail-panel > summary { padding-block: 14px; font-weight: inherit; }
+.award-list .detail-panel[open] { background: var(--white); }
+.award-list .detail-panel[open] > summary, .award-list .detail-panel[open] > .detail-body {
+  padding-inline: clamp(9px, 1.5vw, 20px);
+}
+.award-label { display: block; }
+.award-list > li > .award-label { padding-block: 14px; }
+.award-label strong { color: var(--ink); font-size: 1.055rem; }
+.award-list summary:hover strong { color: var(--accent-dark); }
+.award-description { display: block; color: var(--text); margin-top: 3px; }
+.award-list .media-gallery { max-width: 620px; margin: 4px auto 0; }
+.award-list .media-grid img { height: clamp(190px, 38vw, 355px); max-height: none; }
+.award-links, .award-topics {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 20px;
+  margin-top: 12px;
+}
+.award-links { justify-content: center; }
+.award-links a, .award-topics a { color: var(--accent-dark); text-decoration: underline; text-underline-offset: .19em; }
+.award-topic { margin-top: 30px; }
+.award-topic h3 { font-size: clamp(1.25rem, 2.5vw, 1.65rem); }

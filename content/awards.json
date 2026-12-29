@@ -1,0 +1,637 @@
+{
+  "scholarships": [
+    {
+      "id": "hugle-scholarship",
+      "title": "IEEE Frances B. Hugle Scholarship",
+      "description": "2026 · Scholarship recipient."
+    },
+    {
+      "id": "swe-primera",
+      "title": "SWE Philadelphia Section Collegiate Scholarship",
+      "description": "2025 and 2026 · Primera Engineers Scholarship, awarded by the Philadelphia Section of the Society of Women Engineers.",
+      "images": [
+        "awards-certifications-13",
+        "awards-certifications-16",
+        "awards-certifications-0",
+        "awards-certifications-5"
+      ]
+    },
+    {
+      "id": "alpha-chi",
+      "title": "Alpha Chi National College Honor Society",
+      "description": "2026 · Inducted into the Pennsylvania Delta chapter for lifetime membership.",
+      "images": [
+        "awards-certifications-12",
+        "awards-certifications-carousel-0",
+        "awards-certifications-carousel-1"
+      ]
+    },
+    {
+      "id": "manufacturing-pa",
+      "title": "Manufacturing PA Innovation Program",
+      "description": "2026 · Pennsylvania Manufacturing Fellow and winner of the Innovation Program Expo poster competition.",
+      "images": [
+        "awards-certifications-15",
+        "awards-certifications-1"
+      ],
+      "links": [
+        [
+          "Manufacturing PA feature",
+          "https://manufacturingpa.org/news/2026/09/08-york-mrg-pennair-hanover.html"
+        ]
+      ]
+    },
+    {
+      "id": "ieee-ethics",
+      "title": "IEEE Student Ethics Competition",
+      "description": "2026 · First place at the IEEE Regions 1 & 2 Student Activities Conference at Rowan University.",
+      "images": [
+        "awards-certifications-14",
+        "awards-certifications-2"
+      ]
+    },
+    {
+      "id": "miss-congeniality",
+      "title": "Miss Congeniality",
+      "description": "2026 · Follow The Dream Beauty Pageants.",
+      "images": [
+        "awards-certifications-3"
+      ]
+    },
+    {
+      "id": "top-sophomore",
+      "title": "Engineering Society of York Award",
+      "description": "2025 · Recognized as top sophomore in Engineering and Computer Science at York College.",
+      "images": [
+        "awards-certifications-20",
+        "awards-certifications-4"
+      ]
+    },
+    {
+      "id": "women-in-technology",
+      "title": "Women in Technology Scholarship",
+      "description": "2024 · Recipient of the Technology Council of Central Pennsylvania scholarship.",
+      "images": [
+        "awards-certifications-7",
+        "awards-certifications-10",
+        "awards-certifications-9",
+        "awards-certifications-8",
+        "awards-certifications-11"
+      ]
+    }
+  ],
+  "york": [
+    {
+      "id": "mcnees-certificate",
+      "title": "McNees Accelerator",
+      "description": "2025 · Completed the accelerator with the MedWheel team at York College.",
+      "images": [
+        "awards-certifications-17"
+      ],
+      "links": [
+        [
+          "MedWheel and the McNees Accelerator",
+          "engineering-experience.html#medwheel"
+        ]
+      ]
+    },
+    {
+      "id": "residence-life",
+      "title": "Residence Life Staff Member of the Month",
+      "description": "York College recognized my work as a resident assistant.",
+      "images": [
+        "awards-certifications-21"
+      ]
+    },
+    {
+      "id": "international-week",
+      "title": "Hellenic Mediterranean University International Week",
+      "description": "2024 · Participated in the 11th International Week with the Department of Electronic Engineering in Chania, Crete.",
+      "images": [
+        "awards-certifications-18"
+      ]
+    },
+    {
+      "id": "biotech-in-action",
+      "title": "Biotech in Action",
+      "description": "2023 · Completed a virtual lab program on biotechnology and neurological disease through Biogen Community Lab and Lemelson-MIT.",
+      "images": [
+        "awards-certifications-19"
+      ]
+    }
+  ],
+  "perkiomen": [
+    {
+      "id": "assist-scholarship",
+      "title": "ASSIST Scholarship",
+      "description": "2022–2023 · Full scholarship for my final year of high school in the United States.",
+      "images": [
+        "awards-certifications-33",
+        "awards-certifications-34",
+        "awards-certifications-35"
+      ],
+      "links": [
+        [
+          "ASSIST feature",
+          "https://www.linkedin.com/posts/assistscholars_assistscholars-scholarships-studyabroad-activity-7079692404592697344-vrAa"
+        ],
+        [
+          "Georgia’s Ministry of Education feature",
+          "https://mes.gov.ge/content.php?id=12946&lang=geo"
+        ]
+      ]
+    },
+    {
+      "id": "perkiomen-attendance",
+      "title": "Perkiomen School Certificate of Attendance",
+      "description": "2023 · Completed my final year of high school at Perkiomen.",
+      "images": [
+        "awards-certifications-22",
+        "awards-certifications-30",
+        "awards-certifications-32"
+      ]
+    },
+    {
+      "id": "cum-laude",
+      "title": "Cum Laude Society",
+      "description": "2023 · Admitted as an honorary member through Perkiomen’s chapter.",
+      "images": [
+        "awards-certifications-26"
+      ]
+    },
+    {
+      "id": "shearer-award",
+      "title": "Dr. Herbert B. Shearer Science Award",
+      "description": "2023 · Science award presented by the Perkiomen School faculty.",
+      "images": [
+        "awards-certifications-27"
+      ]
+    },
+    {
+      "id": "academic-gold-key",
+      "title": "Academic Gold Key",
+      "description": "2023 · Perkiomen faculty award for academic excellence and achievement.",
+      "images": [
+        "awards-certifications-23"
+      ]
+    },
+    {
+      "id": "brain-bee",
+      "title": "Annual Brain Bee Award",
+      "description": "2023 · Presented by the University of Pennsylvania’s Mahoney Institute for Neurosciences.",
+      "images": [
+        "awards-certifications-29"
+      ]
+    },
+    {
+      "id": "perkiomen-swimming",
+      "title": "Varsity Swimming Awards",
+      "description": "2022–2023 · Varsity Award and Most Improved Player at Perkiomen.",
+      "images": [
+        "awards-certifications-28",
+        "awards-certifications-24"
+      ]
+    },
+    {
+      "id": "reid-award",
+      "title": "Reid Award for Best Dance Performance",
+      "description": "2023 · Best dance performance at Perkiomen School.",
+      "images": [
+        "awards-certifications-25",
+        "awards-certifications-31"
+      ]
+    }
+  ],
+  "georgia-engineering": [
+    {
+      "id": "saas-hackathon",
+      "title": "Ilia State University SaaS Hackathon",
+      "description": "2023 · Took part with the Bu-Dget team.",
+      "images": [
+        "awards-certifications-36",
+        "awards-certifications-37",
+        "awards-certifications-38"
+      ]
+    },
+    {
+      "id": "wro-georgia",
+      "title": "World Robot Olympiad Georgia",
+      "description": "2023 · My team PAWRO competed in the Georgian regional final.",
+      "images": [
+        "awards-certifications-40",
+        "awards-certifications-41",
+        "awards-certifications-42"
+      ]
+    },
+    {
+      "id": "architecture-engineering",
+      "title": "Architecture and Engineering Competition",
+      "description": "2022 · First place in the radio electronics category. National Youth and Children’s Palace, Tbilisi.",
+      "images": [
+        "awards-certifications-44",
+        "awards-certifications-45"
+      ]
+    },
+    {
+      "id": "step-to-the-future",
+      "title": "STEP to the Future Ideathon",
+      "description": "2022 · Participated in the ideathon at the Digital Transformation Forum of Georgia.",
+      "images": [
+        "awards-certifications-46",
+        "awards-certifications-47"
+      ]
+    },
+    {
+      "id": "kartveli-robotics",
+      "title": "Alexander Kartveli Robotics Competition",
+      "description": "2022 · Certificate of appreciation for participating in the science and robotics event.",
+      "images": [
+        "awards-certifications-48"
+      ]
+    },
+    {
+      "id": "particle-physics-masterclass",
+      "title": "International Masterclass in Particle Physics",
+      "description": "2022 · Participated in the hands-on masterclass at Georgian Technical University.",
+      "images": [
+        "awards-certifications-51"
+      ]
+    },
+    {
+      "id": "cybersecurity-league",
+      "title": "Cyber Security League Hackathon",
+      "description": "2022 · Participated in the hackathon at Caucasus University.",
+      "images": [
+        "awards-certifications-53",
+        "awards-certifications-54"
+      ]
+    },
+    {
+      "id": "steam-exhibition",
+      "title": "STEAM Exhibition",
+      "description": "2022 · Presented Roboto-Musician at the exhibition.",
+      "images": [
+        "awards-certifications-55",
+        "awards-certifications-56"
+      ],
+      "links": [
+        [
+          "Watch the Roboto-Musician demonstration at 3:00",
+          "https://www.facebook.com/Teleskola.1tv.ge/videos/553402263144579"
+        ]
+      ]
+    },
+    {
+      "id": "lego-robotics",
+      "title": "LEGO Robotics Hackathon",
+      "description": "2021 · Second prize at the Georgia’s Innovation and Technology Agency hackathon.",
+      "images": [
+        "awards-certifications-63",
+        "awards-certifications-62",
+        "awards-certifications-58",
+        "awards-certifications-59",
+        "awards-certifications-60",
+        "awards-certifications-61"
+      ]
+    },
+    {
+      "id": "hour-of-code",
+      "title": "Hour of Code",
+      "description": "2021 · Second place and a certificate of completion.",
+      "images": [
+        "awards-certifications-76",
+        "awards-certifications-75"
+      ]
+    },
+    {
+      "id": "digieduhack",
+      "title": "DigiEduHack",
+      "description": "2021 · Represented Tbilisi Classical Gymnasium in the Digital Education for Future challenge.",
+      "images": [
+        "awards-certifications-68",
+        "awards-certifications-69"
+      ],
+      "links": [
+        [
+          "DigiEduHack credential",
+          "https://www.credential.net/d6b99a35-2a88-455e-8564-e779f1fdc0bf"
+        ]
+      ]
+    },
+    {
+      "id": "school-of-engineers",
+      "title": "The School of Engineers",
+      "description": "2021 · Completed the engineering program for high school girls at Ilia State University.",
+      "images": [
+        "awards-certifications-66",
+        "awards-certifications-67"
+      ]
+    },
+    {
+      "id": "geolab-junior",
+      "title": "GeoLab Junior",
+      "description": "2021 · Completed the front-end web development course in HTML and CSS.",
+      "images": [
+        "awards-certifications-70"
+      ]
+    },
+    {
+      "id": "fablab-games",
+      "title": "FabLab Iliauni Game Development",
+      "description": "2021 · Completed the introductory game development course.",
+      "images": [
+        "awards-certifications-71"
+      ]
+    },
+    {
+      "id": "informatics-olympiad",
+      "title": "Georgian Student Olympiad in Informatics",
+      "description": "2020 · Received recognition in the autumn round.",
+      "images": [
+        "awards-certifications-83",
+        "awards-certifications-84"
+      ]
+    },
+    {
+      "id": "mbot-training",
+      "title": "FAB School mBot Training",
+      "description": "2020 · Trained with the mBot Simulator and mBlock.",
+      "images": [
+        "awards-certifications-85",
+        "awards-certifications-86"
+      ]
+    },
+    {
+      "id": "mbot-hackathon",
+      "title": "mBot Simulator Hackathon",
+      "description": "2020 · Participated in the December event at Technopark Georgia.",
+      "images": [
+        "awards-certifications-87",
+        "awards-certifications-88"
+      ]
+    },
+    {
+      "id": "leonardo-da-vinci",
+      "title": "Leonardo da Vinci Student Inventors Competition",
+      "description": "2019 · Third place in the national competition for student inventors and investigators.",
+      "images": [
+        "awards-certifications-89",
+        "awards-certifications-90"
+      ],
+      "links": [
+        [
+          "Roboto-Musician project",
+          "engineering-experience.html#roboto-musician"
+        ]
+      ]
+    },
+    {
+      "id": "stem-festival",
+      "title": "STEM Festival",
+      "description": "2019 · Presented a project and received a participation certificate.",
+      "images": [
+        "awards-certifications-91",
+        "awards-certifications-92",
+        "awards-certifications-93"
+      ]
+    },
+    {
+      "id": "future-camp",
+      "title": "Future Camp Robotics",
+      "description": "2019 · Attended the robotics summer camp at the Cadets Military Lyceum.",
+      "images": [
+        "awards-certifications-94",
+        "awards-certifications-95"
+      ]
+    },
+    {
+      "id": "future-expert",
+      "title": "Future Expert in Cyber Security",
+      "description": "2019 · Presented a report in English at the Caucasus University conference.",
+      "images": [
+        "awards-certifications-96",
+        "awards-certifications-97"
+      ]
+    },
+    {
+      "id": "startup-weekend",
+      "title": "Startup Weekend Youth Tbilisi",
+      "description": "2018 · Took an idea from concept to prototype in a youth entrepreneurship program.",
+      "images": [
+        "awards-certifications-103"
+      ]
+    },
+    {
+      "id": "3d-modeling",
+      "title": "3D Modeling and Printing",
+      "description": "2017 · Completed the training at Technopark Georgia.",
+      "images": [
+        "awards-certifications-107",
+        "awards-certifications-108"
+      ]
+    }
+  ],
+  "georgia-school": [
+    {
+      "id": "digital-learning-day",
+      "title": "Digital Learning Day",
+      "description": "2023 · Guest speaker at a webinar on digital literacy organized by the IIU Research Centre.",
+      "images": [
+        "awards-certifications-39"
+      ]
+    },
+    {
+      "id": "youth-outreach",
+      "title": "Youth Outreach Certificate",
+      "description": "2023 · Recognized for helping students who are deaf or hard of hearing explore robotics and STEM.",
+      "images": [
+        "awards-certifications-52"
+      ]
+    },
+    {
+      "id": "georgian-model-un",
+      "title": "Georgian Model United Nations",
+      "description": "2022 · Served as a delegate at the Tbilisi conference.",
+      "images": [
+        "awards-certifications-49"
+      ]
+    },
+    {
+      "id": "scientific-picnic",
+      "title": "Scientific Picnic",
+      "description": "2022 · Recognized for participation as a volunteer visual programming teacher with American Corner Rustavi.",
+      "images": [
+        "awards-certifications-50"
+      ],
+      "links": [
+        [
+          "American Corner volunteering",
+          "leadership.html#american-corner"
+        ]
+      ]
+    },
+    {
+      "id": "gymnasium-recognition",
+      "title": "Tbilisi Classical Gymnasium Merit Award",
+      "description": "2021–2022 · Recognized for academic performance and school and extracurricular activities.",
+      "images": [
+        "awards-certifications-64",
+        "awards-certifications-65"
+      ]
+    },
+    {
+      "id": "etwinning-quality",
+      "title": "eTwinning Pupil Quality Label",
+      "description": "2022 · Earned a quality label for the project “Be Informed, Be Safe.”",
+      "images": [
+        "awards-certifications-104"
+      ]
+    },
+    {
+      "id": "georgia-poem",
+      "title": "Georgian Poetry Competition",
+      "description": "2021 · Third place for a Georgian-language poem in a competition marking the International Day for the Elimination of Violence Against Women.",
+      "images": [
+        "awards-certifications-74"
+      ]
+    },
+    {
+      "id": "me-and-summer",
+      "title": "Me and Summer Writing Competition",
+      "description": "2021 · Third place for a piece on the pandemic and human relationships.",
+      "images": [
+        "awards-certifications-72",
+        "awards-certifications-73"
+      ]
+    },
+    {
+      "id": "transformers-mentor",
+      "title": "Transformers STEAM Hackathon",
+      "description": "2020 · Recognized for mentoring at the Robolab and SIQA hackathon.",
+      "images": [
+        "awards-certifications-79",
+        "awards-certifications-80"
+      ]
+    },
+    {
+      "id": "schoolbook-award",
+      "title": "Schoolbook Academic Recognition",
+      "description": "2019–2020 · Recognized for the highest academic rating on Schoolbook.",
+      "images": [
+        "awards-certifications-98",
+        "awards-certifications-99"
+      ]
+    },
+    {
+      "id": "summer-reading",
+      "title": "U.S. Embassy Summer Reading Challenge",
+      "description": "Gold level for completing the reading challenge in Georgian and English.",
+      "images": [
+        "awards-certifications-100"
+      ]
+    },
+    {
+      "id": "cs-education-week",
+      "title": "Computer Science Education Week",
+      "description": "2019 · Recognized for taking part in the education week in Tbilisi.",
+      "images": [
+        "awards-certifications-81",
+        "awards-certifications-82"
+      ]
+    },
+    {
+      "id": "etwinning-cultural-heritage",
+      "title": "Cultural Heritage of Georgia",
+      "description": "2018 · Participated in the eTwinning Plus tourist guide competition.",
+      "images": [
+        "awards-certifications-105",
+        "awards-certifications-106"
+      ]
+    },
+    {
+      "id": "children-archaeology",
+      "title": "Children’s Archaeology Program",
+      "description": "2017 · Participated in the Samtavro Field excavation program in Mtskheta.",
+      "images": [
+        "awards-certifications-113",
+        "awards-certifications-114"
+      ]
+    },
+    {
+      "id": "greece-summer-programs",
+      "title": "Summer Programs in Greece",
+      "description": "2019 and 2020 · Attended two summer programs in Greece."
+    },
+    {
+      "id": "tbc-scholarship",
+      "title": "TBC Bank Scholarship",
+      "description": "Received a monetary prize and became a TBC Bank Scholar."
+    },
+    {
+      "id": "early-stem-photos",
+      "title": "Early STEM Events",
+      "description": "Photos from STEM events and a television appearance in Georgia.",
+      "images": [
+        "awards-certifications-57",
+        "awards-certifications-77",
+        "awards-certifications-78"
+      ]
+    }
+  ],
+  "georgia-arts": [
+    {
+      "id": "art-dance-cup",
+      "title": "Art-Dance Cup",
+      "description": "2020 · Second place in the senior solo dance category.",
+      "images": [
+        "awards-certifications-115",
+        "awards-certifications-116"
+      ]
+    },
+    {
+      "id": "davitiani",
+      "title": "Davitiani Folklore Festival",
+      "description": "2020 · Named a laureate by the International Association for Georgian Folklore Development.",
+      "images": [
+        "awards-certifications-117"
+      ]
+    },
+    {
+      "id": "music-school",
+      "title": "David Andguladze Art School No. 14",
+      "description": "2019 · Completed the six-year voice program, including piano, with the highest grade in each subject.",
+      "images": [
+        "awards-certifications-43"
+      ]
+    },
+    {
+      "id": "mziuri",
+      "title": "Mziuri Folklore Festival Diplomas",
+      "description": "2016–2018 · Named a festival laureate while dancing with the Mziuri ensemble.",
+      "images": [
+        "awards-certifications-119",
+        "awards-certifications-120",
+        "awards-certifications-121",
+        "awards-certifications-118"
+      ]
+    },
+    {
+      "id": "table-tennis",
+      "title": "Gymnasium Table Tennis Championship",
+      "description": "2017 · Reached the final at Tbilisi Classical Gymnasium.",
+      "images": [
+        "awards-certifications-111",
+        "awards-certifications-112"
+      ]
+    },
+    {
+      "id": "chess-championship",
+      "title": "Britannic School Chess Championship",
+      "description": "2016 · First place in the girls’ division of the fifth-grade championship.",
+      "images": [
+        "awards-certifications-109",
+        "awards-certifications-110"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+[
+  {
+    "id": "index",
+    "title": "Baia Grdzelishvili",
+    "nav": "About me",
+    "description": "Baia Grdzelishvili’s personal website. Explore her education, research, engineering projects, leadership, awards, and creative interests."
+  },
+  {
+    "id": "academics",
+    "title": "Academics",
+    "nav": "Academics",
+    "description": "My education in Georgia and Pennsylvania, including scholarships, undergraduate research, coursework, and campus involvement.",
+    "sections": [
+      [
+        "york",
+        "Undergraduate"
+      ],
+      [
+        "perkiomen",
+        "High School (America)"
+      ],
+      [
+        "georgia",
+        "High School and Earlier (Georgia)"
+      ]
+    ],
+    "banner": "academics-banner-0"
+  },
+  {
+    "id": "engineering-experience",
+    "title": "Engineering Experience",
+    "nav": "Engineering",
+    "description": "Language learning research, two co-ops at MRG Laboratories, and projects spanning hardware, robotics, and software.",
+    "feature": {
+      "intro": "I design hardware for lab automation, build prototypes with teammates, and research how English speakers learn Georgian.",
+      "photo": "engineering-experience-5"
+    },
+    "sections": [
+      [
+        "co-ops",
+        "Professional experience"
+      ],
+      [
+        "research",
+        "Research"
+      ],
+      [
+        "projects",
+        "Projects"
+      ],
+      [
+        "competitions",
+        "Competitions & hackathons"
+      ]
+    ],
+    "banner": "engineering-experience-banner-0"
+  },
+  {
+    "id": "leadership",
+    "title": "Leadership",
+    "nav": "Leadership",
+    "description": "IEEE student leadership, conferences, mentoring, and robotics education in Pennsylvania and Georgia.",
+    "feature": {
+      "intro": "I lead York College’s IEEE Student Branch and mentor students through hands-on STEM programs in Pennsylvania and Georgia.",
+      "photo": "leadership-carousel-13"
+    },
+    "sections": [
+      [
+        "ieee",
+        "IEEE Student Branch"
+      ],
+      [
+        "campus",
+        "Campus programs"
+      ],
+      [
+        "conferences",
+        "Conferences & visits"
+      ],
+      [
+        "volunteering",
+        "Volunteering"
+      ]
+    ],
+    "banner": "leadership-banner-0"
+  },
+  {
+    "id": "awards-certifications",
+    "title": "Awards & Certifications",
+    "nav": "Awards",
+    "description": "Scholarships, competition results, recognitions, and certificates from my work in the United States and Georgia.",
+    "sections": [
+      [
+        "scholarships",
+        "Scholarships & awards"
+      ],
+      [
+        "york",
+        "York College"
+      ],
+      [
+        "perkiomen",
+        "Perkiomen"
+      ],
+      [
+        "georgia",
+        "Georgia & earlier work"
+      ]
+    ],
+    "banner": "awards-certifications-banner-0"
+  },
+  {
+    "id": "contact",
+    "title": "Contact & links",
+    "nav": "Contact",
+    "description": "Get in touch about research, engineering projects, mentorship, or professional opportunities.",
+    "banner": "contact-links-banner-0"
+  }
+]
